@@ -5,6 +5,8 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Linked each essay's Previous/Next lines to the neighbouring essay in this repository
+  (Essay I's Next link previously pointed to Substack). Link text is unchanged.
 - Added each work's cover plate from `brand/covers/` at the top of the essay, above the series
   line, matching the Substack posts. Alt text comes from `catalog.json`.
 - Renamed the series from *The Economics of Execution* to *The Economics of AI-Native Execution*

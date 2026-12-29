@@ -1109,6 +1109,6 @@ This essay introduces the complementary principle that determines how far that a
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: The Code Supply Chain — Engineering in an Age of Abundant Code.*
+*Previous: [The Code Supply Chain — Engineering in an Age of Abundant Code](03-the-code-supply-chain.md).*
 
-*Next: The Engineer as a Mini-Founder — The Convergence of Engineering, Product, and Business.*
+*Next: [The Engineer as a Mini-Founder — The Convergence of Engineering, Product, and Business](05-the-rise-of-the-mini-founder.md).*

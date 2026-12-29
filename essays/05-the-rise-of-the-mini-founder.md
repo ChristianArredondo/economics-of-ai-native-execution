@@ -896,6 +896,6 @@ The next question is how the economic value of the individuals directing that pr
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era.*
+*Previous: [The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era](04-the-economics-of-engineering-quality.md).*
 
-*Next: Measuring Engineering in the AI Era — From Engineering Activity to Economic Contribution.*
+*Next: [Measuring Engineering in the AI Era — From Engineering Activity to Economic Contribution](06-measuring-engineering-in-the-ai-era.md).*

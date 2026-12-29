@@ -668,6 +668,6 @@ That is the subject of the final essay.
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: Why Engineers Will Negotiate Like Professional Athletes.*
+*Previous: [Why Engineers Will Negotiate Like Professional Athletes](08-why-engineers-will-negotiate-like-professional-athletes.md).*
 
-*Next: The AI-Native Enterprise.*
+*Next: [The AI-Native Enterprise](10-the-ai-native-enterprise.md).*

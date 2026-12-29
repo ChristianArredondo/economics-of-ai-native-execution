@@ -1172,6 +1172,6 @@ It requires understanding the economic consequences of the opportunities they se
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: The Engineer as a Mini-Founder — The Convergence of Engineering, Product, and Business.*
+*Previous: [The Engineer as a Mini-Founder — The Convergence of Engineering, Product, and Business](05-the-rise-of-the-mini-founder.md).*
 
-*Next: The Power Law of Human Talent in the AI Era — Will AI Turn 10x Engineers Into 100x Engineers?*
+*Next: [The Power Law of Human Talent in the AI Era — Will AI Turn 10x Engineers Into 100x Engineers?](07-the-power-law-of-human-talent.md)*

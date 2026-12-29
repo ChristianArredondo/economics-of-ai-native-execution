@@ -828,6 +828,6 @@ But it will increasingly need people and organizations capable of determining wh
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: Outcome-Driven Development: What Facebook Knew Before AI.*
+*Previous: [Outcome-Driven Development: What Facebook Knew Before AI](01-outcome-driven-development.md).*
 
-*Next: The Code Supply Chain — Engineering in an Age of Abundant Code.*
+*Next: [The Code Supply Chain — Engineering in an Age of Abundant Code](03-the-code-supply-chain.md).*

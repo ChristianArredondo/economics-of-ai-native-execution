@@ -604,6 +604,6 @@ If the contribution of certain individuals becomes sufficiently large, observabl
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: Measuring Engineering in the AI Era.*
+*Previous: [Measuring Engineering in the AI Era](06-measuring-engineering-in-the-ai-era.md).*
 
-*Next: Why Engineers Will Negotiate Like Professional Athletes.*
+*Next: [Why Engineers Will Negotiate Like Professional Athletes](08-why-engineers-will-negotiate-like-professional-athletes.md).*

@@ -1088,6 +1088,6 @@ It is to maximize the rate at which economically valuable outcomes can be safely
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: The Falling Marginal Cost of Software — When Code Stops Being Scarce.*
+*Previous: [The Falling Marginal Cost of Software — When Code Stops Being Scarce](02-the-falling-marginal-cost-of-software.md).*
 
-*Next: The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era.*
+*Next: [The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era](04-the-economics-of-engineering-quality.md).*

@@ -886,4 +886,4 @@ It may be the ability to determine what is worth building, and to prove that it 
 
 *Revision 1.1 — Expanded the practical foundations of Outcome-Driven Development to include impact-sized roadmapping, engineering artifact hierarchies, delivery and validation latency, the offense-defense principle, and the recursive application of ODD to engineering organizations themselves.*
 
-*Next: [The Falling Marginal Cost of Software — what happens when code stops being scarce?](https://christianarredondo.substack.com/p/the-falling-marginal-cost-of-software)*
+*Next: [The Falling Marginal Cost of Software — what happens when code stops being scarce?](02-the-falling-marginal-cost-of-software.md)*

@@ -816,4 +816,4 @@ Artificial intelligence is another chapter in that history.
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: From AI-Assisted to AI-Native.*
+*Previous: [From AI-Assisted to AI-Native](09-from-ai-assisted-to-ai-native.md).*

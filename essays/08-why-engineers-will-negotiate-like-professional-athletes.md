@@ -703,6 +703,6 @@ That is the subject of the third part of this series.
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: The Power Law of Human Talent.*
+*Previous: [The Power Law of Human Talent](07-the-power-law-of-human-talent.md).*
 
-*Next: From AI-Assisted to AI-Native.*
+*Next: [From AI-Assisted to AI-Native](09-from-ai-assisted-to-ai-native.md).*
