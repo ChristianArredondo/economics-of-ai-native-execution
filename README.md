@@ -73,6 +73,13 @@ This confirms every imported file matches the baseline apart from the series tit
 revisions declared in `edition.json`. `tools/check_import.py` verifies the original baseline
 only, so it passes on the baseline commit and fails once the edition diverges, by design.
 
+## Citation
+
+Cite as: Arredondo, C. (2026). *The Economics of AI-Native Execution* (Version 1.0).
+https://christianarredondo.substack.com
+
+Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
+
 ## Feedback
 
 Counterexamples, corrections, and reports of where an argument fails are welcome.

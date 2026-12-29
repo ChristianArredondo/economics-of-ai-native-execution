@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite it as below."
+type: software
+title: "The Economics of AI-Native Execution"
+abstract: >-
+  Ten essays and a research appendix on how AI changes what software teams
+  build, how they verify it, and who captures the value.
+authors:
+  - family-names: Arredondo
+    given-names: Christian
+    orcid: "https://orcid.org/0009-0002-4002-523X"
+version: "1.0"
+date-released: 2026-12-28
+url: "https://christianarredondo.substack.com"
+keywords:
+  - AI-native engineering
+  - software economics
+  - engineering leadership
+  - software quality
+  - engineering measurement
+preferred-citation:
+  type: generic
+  title: "The Economics of AI-Native Execution"
+  authors:
+    - family-names: Arredondo
+      given-names: Christian
+      orcid: "https://orcid.org/0009-0002-4002-523X"
+  version: "1.0"
+  year: 2026
+  month: 12
+  url: "https://christianarredondo.substack.com"
