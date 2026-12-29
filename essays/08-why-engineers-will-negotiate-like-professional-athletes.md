@@ -697,6 +697,10 @@ That is the subject of the third part of this series.
 
 *This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
+### Empirical evidence
+
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
+
 *Previous: The Power Law of Human Talent.*
 
 *Next: From AI-Assisted to AI-Native.*

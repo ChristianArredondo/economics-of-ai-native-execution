@@ -2,6 +2,12 @@
   "series_title": "The Economics of AI-Native Execution",
   "baseline_series_title": "The Economics of Execution",
   "baseline_commit_note": "Baseline import of the December 2026 edition; checksums in import-sha256.json.",
-  "renamed_paths": ["essays/", "field-guides/"],
-  "revised_since_import": []
+  "renamed_paths": [
+    "essays/",
+    "field-guides/"
+  ],
+  "revised_since_import": [
+    "essays/08-why-engineers-will-negotiate-like-professional-athletes.md",
+    "essays/10-the-ai-native-enterprise.md"
+  ]
 }

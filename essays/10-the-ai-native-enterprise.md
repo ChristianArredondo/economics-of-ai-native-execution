@@ -810,4 +810,8 @@ Artificial intelligence is another chapter in that history.
 
 *This essay concludes the ten-part introductory series of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
+### Empirical evidence
+
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
+
 *Previous: From AI-Assisted to AI-Native.*

@@ -15,6 +15,8 @@ Original Substack publication dates are not changed by edits here.
   and added `archive_url` for the copies at christianarredondo.build/writing. Each Substack
   URL was taken from the archive page's "Read the full post" link and confirmed to load with
   the matching title (checked 2026-12-29).
+- Added the "Empirical evidence" pointer to Appendix A at the end of Essays VIII and X,
+  matching the other essays and the updated Substack posts (2026-12-29).
 - Added `CITATION.cff` (version 1.0, released 2026-12-28, with the author's ORCID iD).
 - Added README with essay index, CHANGELOG and .gitignore.
 
