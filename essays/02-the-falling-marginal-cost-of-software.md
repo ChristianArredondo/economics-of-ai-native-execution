@@ -4,7 +4,7 @@
 
 ---
 
-*The Economics of Execution — Part I: The Economics of Software Production (Essay II)*
+*The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay II)*
 
 In 1865, the English economist William Stanley Jevons observed something counterintuitive about the relationship between technological efficiency and resource consumption.
 
@@ -820,11 +820,11 @@ But it will increasingly need people and organizations capable of determining wh
 
 ---
 
-*This essay is part of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 ### Empirical evidence
 
-Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of Execution.
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
 *Previous: Outcome-Driven Development: What Facebook Knew Before AI.*
 

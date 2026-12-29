@@ -5,6 +5,12 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Renamed the series from *The Economics of Execution* to *The Economics of AI-Native Execution*
+  in the essays, Appendix A, the field guide and the README (31 mentions in 12 files).
+  Essay titles, headings, figure paths and original publication dates are unchanged.
+  The brand kit in `brand/kit/` is original reference material and keeps the earlier name.
+- Added `edition.json` (series title) and `tools/check_edition.py`, which verifies the current
+  edition against the baseline checksums without changing them.
 - Added README with essay index, CHANGELOG and .gitignore.
 
 ## Baseline import — December 2026 edition

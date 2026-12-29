@@ -2,7 +2,7 @@
 
 ### The Allocation of Intelligence, Execution, and Economic Value
 
-*The Economics of Execution — Part III: The AI-Native Enterprise (Essay X)*
+*The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay X)*
 
 In 1937, the economist Ronald Coase published a paper that asked a deceptively simple question.
 
@@ -808,6 +808,6 @@ Artificial intelligence is another chapter in that history.
 
 ---
 
-*This essay concludes the ten-part introductory series of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay concludes the ten-part introductory series of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 *Previous: From AI-Assisted to AI-Native.*

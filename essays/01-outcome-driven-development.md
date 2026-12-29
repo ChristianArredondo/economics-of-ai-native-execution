@@ -2,7 +2,7 @@
 
 *Why the development philosophy of the world’s most productive engineering organizations is becoming a necessity for everyone.*
 
-**The Economics of Execution — Part I: The Economics of Software Production (Essay I)**
+**The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay I)**
 
 Christian Arredondo · December 8, 2026
 
@@ -880,7 +880,7 @@ It may be the ability to determine what is worth building, and to prove that it 
 
 ---
 
-*This essay is the first installment of The Economics of Execution, a series exploring how artificial intelligence changes the economics of software engineering, organizational design, and human talent.*
+*This essay is the first installment of The Economics of AI-Native Execution, a series exploring how artificial intelligence changes the economics of software engineering, organizational design, and human talent.*
 
 *Revision 1.1 — Expanded the practical foundations of Outcome-Driven Development to include impact-sized roadmapping, engineering artifact hierarchies, delivery and validation latency, the offense-defense principle, and the recursive application of ODD to engineering organizations themselves.*
 

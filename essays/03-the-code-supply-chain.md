@@ -4,7 +4,7 @@
 
 ---
 
-*The Economics of Execution — Part I: The Economics of Software Production (Essay III)*
+*The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay III)*
 
 In April 1956, the Ideal X, a converted oil tanker, departed Newark, New Jersey, carrying 58 shipping containers bound for Houston, Texas.
 
@@ -1080,11 +1080,11 @@ It is to maximize the rate at which economically valuable outcomes can be safely
 
 ---
 
-*This essay is part of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 ### Empirical evidence
 
-Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of Execution.
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
 *Previous: The Falling Marginal Cost of Software — When Code Stops Being Scarce.*
 

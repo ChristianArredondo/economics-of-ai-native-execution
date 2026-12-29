@@ -4,7 +4,7 @@
 
 ---
 
-*The Economics of Execution — Part II: The Economics of Human Contribution (Essay VI)*
+*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VI)*
 
 Imagine two software engineers operating within the same organization.
 
@@ -1164,11 +1164,11 @@ It requires understanding the economic consequences of the opportunities they se
 
 ---
 
-*This essay is part of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 ### Empirical evidence
 
-Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of Execution.
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
 *Previous: The Engineer as a Mini-Founder — The Convergence of Engineering, Product, and Business.*
 

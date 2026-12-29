@@ -2,7 +2,7 @@
 
 ### Bargaining Power and the Economics of Employment in the AI Era
 
-*The Economics of Execution — Part II: The Economics of Human Contribution (Essay VIII)*
+*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VIII)*
 
 ---
 
@@ -695,7 +695,7 @@ That is the subject of the third part of this series.
 
 ---
 
-*This essay is part of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 *Previous: The Power Law of Human Talent.*
 

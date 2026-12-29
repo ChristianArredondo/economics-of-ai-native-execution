@@ -4,7 +4,7 @@
 
 ---
 
-*The Economics of Execution — Part II: The Economics of Human Contribution (Essay V)*
+*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay V)*
 
 The early-stage technology founder occupies an unusual position in the economy.
 
@@ -888,11 +888,11 @@ The next question is how the economic value of the individuals directing that pr
 
 ---
 
-*This essay is part of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 ### Empirical evidence
 
-Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of Execution.
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
 *Previous: The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era.*
 

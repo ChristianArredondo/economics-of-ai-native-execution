@@ -1,4 +1,4 @@
-# The Economics of Execution
+# The Economics of AI-Native Execution
 
 **When AI makes implementation cheaper, what becomes worth doing?**
 
@@ -7,7 +7,8 @@ teams build, how they verify it, and who captures the value. Cheaper code can ma
 previously marginal work worth doing. Verification, coordination, scarce judgment, and the
 time it takes to observe an outcome can still limit the return.
 
-> Series title under review. This repository currently holds the baseline edition as published.
+> Previously published as *The Economics of Execution*. The essays, their titles and their original
+> publication dates are unchanged; only the series name was updated in this edition.
 
 ## Essays
 
@@ -53,15 +54,20 @@ essays/            one Markdown file per work; figures in essays/images/essay-NN
 field-guides/      practical guides drawn from the essays
 brand/             cover plates (covers/) and the original brand kit (kit/)
 catalog.json       machine-readable index of the works
+edition.json       series title for this edition and the baseline it derives from
 import-sha256.json checksums of the baseline import (provenance; never refreshed)
 tools/             maintenance scripts
 ```
 
-Verify the baseline import (Python 3.10+, no dependencies):
+Check the current edition (Python 3.10+, no dependencies):
 
 ```
-python3 tools/check_import.py
+python3 tools/check_edition.py
 ```
+
+This confirms every imported file matches the baseline apart from the series title and any
+revisions declared in `edition.json`. `tools/check_import.py` verifies the original baseline
+only, so it passes on the baseline commit and fails once the edition diverges, by design.
 
 ## Feedback
 

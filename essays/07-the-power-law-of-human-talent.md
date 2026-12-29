@@ -4,7 +4,7 @@
 
 ---
 
-*The Economics of Execution — Part II: The Economics of Human Contribution (Essay VII)*
+*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VII)*
 
 In 1981, economist Sherwin Rosen examined a peculiar characteristic of certain labor markets.
 
@@ -596,11 +596,11 @@ If the contribution of certain individuals becomes sufficiently large, observabl
 
 ---
 
-*This essay is part of The Economics of Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
 
 ### Empirical evidence
 
-Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of Execution.
+Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
 *Previous: Measuring Engineering in the AI Era.*
 

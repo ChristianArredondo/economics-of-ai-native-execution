@@ -2,7 +2,7 @@
 
 ### An empirical examination of the changing economics of software production
 
-*The Economics of Execution · Research Appendix · December 2026 edition*
+*The Economics of AI-Native Execution · Research Appendix · December 2026 edition*
 
 ---
 
@@ -14,7 +14,7 @@ There is another possibility. In its account of how engineering practices change
 
 The count alone cannot distinguish between the two explanations.
 
-That difficulty runs through the ten essays in The Economics of Execution. The introduction of AI into software production has made some changes unusually visible. We can count how many contributions an agent authors, how often a second engineer reviews them, and how many reach production. We have considerably less information about the decisions those contributions improved or the costs they imposed elsewhere.
+That difficulty runs through the ten essays in The Economics of AI-Native Execution. The introduction of AI into software production has made some changes unusually visible. We can count how many contributions an agent authors, how often a second engineer reviews them, and how many reach production. We have considerably less information about the decisions those contributions improved or the costs they imposed elsewhere.
 
 This appendix examines five cases in which we can begin to make those distinctions. It will also keep a record of where the evidence falls short and where it gives us reason to reconsider the argument.
 
@@ -161,7 +161,7 @@ The original finding should remain in the record. It establishes that experience
 
 ## 3. The relationship between evidence and theory
 
-The table below records how far the evidence in this edition reaches. Each row refers to the corresponding essay in The Economics of Execution.
+The table below records how far the evidence in this edition reaches. Each row refers to the corresponding essay in The Economics of AI-Native Execution.
 
 | Essay | Current assessment |
 | --- | --- |

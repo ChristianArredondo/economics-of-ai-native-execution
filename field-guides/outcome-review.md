@@ -1,6 +1,6 @@
 # Outcome review
 
-*The Economics of Execution · Christian Arredondo · Field guide 01 · Pilot edition 0.1*
+*The Economics of AI-Native Execution · Christian Arredondo · Field guide 01 · Pilot edition 0.1*
 
 Use this with a team before committing engineering time and again when results are available. A feature request supplies a hypothesis. The decision concerns the change the team wants to see and the cost of getting there.
 
