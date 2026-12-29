@@ -1,0 +1,21 @@
+{
+  "color": {
+    "parchment": "#F3EFE5",
+    "graphite": "#202A35",
+    "oxide-red": "#B63D2F",
+    "steel-blue": "#344D63",
+    "warm-gray": "#A59B89"
+  },
+  "font": {
+    "headline": "Newsreader, Georgia, serif",
+    "body": "Source Serif 4, Georgia, serif",
+    "ui": "Inter, system-ui, sans-serif",
+    "mono": "IBM Plex Mono, monospace"
+  },
+  "layout": {
+    "readingMeasure": "68ch",
+    "coverAspectRatio": "16:9",
+    "webCoverWidth": 1920,
+    "webCoverHeight": 1080
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "author": "Christian Arredondo",
+  "documents": [
+    {
+      "id": "01",
+      "title": "Outcome-Driven Development: What Facebook Knew Before AI",
+      "path": "essays/01-outcome-driven-development.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-01/figure-01.webp",
+        "images/essay-01/figure-02.webp",
+        "images/essay-01/figure-03.webp",
+        "images/essay-01/figure-04.webp",
+        "images/essay-01/figure-05.webp",
+        "images/essay-01/figure-06.webp",
+        "images/essay-01/figure-07.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-01.webp",
+        "alt": "A convex lens focuses parallel rays on a single red point.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "1 - Vintage Optical Focusing Apparatus(1).webp"
+      }
+    },
+    {
+      "id": "02",
+      "title": "The Falling Marginal Cost of Software",
+      "path": "essays/02-the-falling-marginal-cost-of-software.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-02/figure-01.webp",
+        "images/essay-02/figure-02.webp",
+        "images/essay-02/figure-03.webp",
+        "images/essay-02/figure-04.webp",
+        "images/essay-02/figure-05.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-02.webp",
+        "alt": "A rotary press produces sheets of varied patterns, with one sheet highlighted in red.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "2 - Engraved Rotary Press and Expanding Patterns(2).webp"
+      }
+    },
+    {
+      "id": "03",
+      "title": "The Code Supply Chain",
+      "path": "essays/03-the-code-supply-chain.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-03/figure-01.webp",
+        "images/essay-03/figure-02.webp",
+        "images/essay-03/figure-03.webp",
+        "images/essay-03/figure-04.webp",
+        "images/essay-03/figure-05.webp",
+        "images/essay-03/figure-06.webp",
+        "images/essay-03/figure-07.webp",
+        "images/essay-03/figure-08.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-03.webp",
+        "alt": "A red probe inspects one of the components moving along a mechanical assembly line.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "3 - Vintage Industrial Assembly Line Engraving(2).webp"
+      }
+    },
+    {
+      "id": "04",
+      "title": "The Economics of Engineering Quality",
+      "path": "essays/04-the-economics-of-engineering-quality.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-04/figure-01.webp",
+        "images/essay-04/figure-02.webp",
+        "images/essay-04/figure-03.webp",
+        "images/essay-04/figure-04.webp",
+        "images/essay-04/figure-05.webp",
+        "images/essay-04/figure-06.webp",
+        "images/essay-04/figure-07.webp",
+        "images/essay-04/figure-08.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-04.webp",
+        "alt": "A level beam balances machined components against a single calibrated weight.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "4 - Precision Balance_ Equilibrium in Engineering(1).webp"
+      }
+    },
+    {
+      "id": "05",
+      "title": "The Rise of the Mini-Founder",
+      "path": "essays/05-the-rise-of-the-mini-founder.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-05/figure-01.webp",
+        "images/essay-05/figure-02.webp",
+        "images/essay-05/figure-03.webp",
+        "images/essay-05/figure-04.webp",
+        "images/essay-05/figure-05.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-05.webp",
+        "alt": "Several geared shafts converge at a red coupling and drive one output shaft.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "5 - Vintage Multi-Shaft Gearbox Engraving.webp"
+      }
+    },
+    {
+      "id": "06",
+      "title": "Measuring Engineering in the AI Era",
+      "path": "essays/06-measuring-engineering-in-the-ai-era.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-06/figure-01.webp",
+        "images/essay-06/figure-02.webp",
+        "images/essay-06/figure-03.webp",
+        "images/essay-06/figure-04.webp",
+        "images/essay-06/figure-05.webp",
+        "images/essay-06/figure-06.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-06.webp",
+        "alt": "A mechanical recorder traces a rising line on a rotating paper drum.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "6 - Vintage Mechanical Chart Recorder Engraving.webp"
+      }
+    },
+    {
+      "id": "07",
+      "title": "The Power Law of Human Talent",
+      "path": "essays/07-the-power-law-of-human-talent.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-07/figure-01.webp",
+        "images/essay-07/figure-02.webp",
+        "images/essay-07/figure-03.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-07.webp",
+        "alt": "Three levers move pointers by different amounts on separate scales.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "7 - Three Levers, Unequal Output.webp"
+      }
+    },
+    {
+      "id": "08",
+      "title": "Why Engineers Will Negotiate Like Professional Athletes",
+      "path": "essays/08-why-engineers-will-negotiate-like-professional-athletes.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-08/figure-01.webp",
+        "images/essay-08/figure-02.webp",
+        "images/essay-08/figure-03.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-08.webp",
+        "alt": "A screw press stamps a laurel wreath onto a red wax seal.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "8 - Laurel-sealed contract press.webp"
+      }
+    },
+    {
+      "id": "09",
+      "title": "From AI-Assisted to AI-Native",
+      "path": "essays/09-from-ai-assisted-to-ai-native.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-09/figure-01.webp",
+        "images/essay-09/figure-02.webp",
+        "images/essay-09/figure-03.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-09.webp",
+        "alt": "Belt-driven machines share an overhead shaft on the left, while individual motors power machines on the right.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "9 - From Line Shafts to Unit Drives.webp"
+      }
+    },
+    {
+      "id": "10",
+      "title": "The AI-Native Enterprise",
+      "path": "essays/10-the-ai-native-enterprise.md",
+      "published_url": null,
+      "figures": [
+        "images/essay-10/figure-01.webp",
+        "images/essay-10/figure-02.webp",
+        "images/essay-10/figure-03.webp"
+      ],
+      "cover": {
+        "path": "brand/covers/plate-10.webp",
+        "alt": "Three geared modules connect to a single measuring dial.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "10 - Three modules, one measure.webp"
+      }
+    },
+    {
+      "id": "A",
+      "title": "Appendix A — Evidence from Industry",
+      "path": "essays/appendix-a-evidence-from-industry.md",
+      "published_url": null,
+      "figures": [],
+      "cover": {
+        "path": "brand/covers/plate-a.webp",
+        "alt": "A comparison microscope brings two specimens into view, one marked with a red dot.",
+        "width": 1672,
+        "height": 941,
+        "original_filename": "appendix a -plate-a-the-observation-of-evidence.webp"
+      }
+    }
+  ]
+}
