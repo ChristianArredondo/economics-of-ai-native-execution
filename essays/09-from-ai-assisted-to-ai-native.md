@@ -2,6 +2,8 @@
 
 ### The Organizational Architecture of Abundant Execution
 
+![Belt-driven machines share an overhead shaft on the left, while individual motors power machines on the right.](../brand/covers/plate-09.webp)
+
 *The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay IX)*
 
 Toward the end of the nineteenth century, industrial electricity introduced an opportunity to reconsider the design of the factory.

@@ -4,6 +4,8 @@
 
 ---
 
+![A mechanical recorder traces a rising line on a rotating paper drum.](../brand/covers/plate-06.webp)
+
 *The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VI)*
 
 Imagine two software engineers operating within the same organization.

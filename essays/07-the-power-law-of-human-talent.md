@@ -4,6 +4,8 @@
 
 ---
 
+![Three levers move pointers by different amounts on separate scales.](../brand/covers/plate-07.webp)
+
 *The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VII)*
 
 In 1981, economist Sherwin Rosen examined a peculiar characteristic of certain labor markets.

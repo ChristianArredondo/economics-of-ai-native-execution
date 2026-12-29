@@ -2,6 +2,8 @@
 
 ### The Allocation of Intelligence, Execution, and Economic Value
 
+![Three geared modules connect to a single measuring dial.](../brand/covers/plate-10.webp)
+
 *The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay X)*
 
 In 1937, the economist Ronald Coase published a paper that asked a deceptively simple question.

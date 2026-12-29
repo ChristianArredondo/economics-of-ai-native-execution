@@ -2,6 +2,8 @@
 
 *Why the development philosophy of the world’s most productive engineering organizations is becoming a necessity for everyone.*
 
+![A convex lens focuses parallel rays on a single red point.](../brand/covers/plate-01.webp)
+
 **The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay I)**
 
 Christian Arredondo · December 8, 2026

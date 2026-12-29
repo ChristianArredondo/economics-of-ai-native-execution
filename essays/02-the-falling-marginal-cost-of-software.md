@@ -4,6 +4,8 @@
 
 ---
 
+![A rotary press produces sheets of varied patterns, with one sheet highlighted in red.](../brand/covers/plate-02.webp)
+
 *The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay II)*
 
 In 1865, the English economist William Stanley Jevons observed something counterintuitive about the relationship between technological efficiency and resource consumption.

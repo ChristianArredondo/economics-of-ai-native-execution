@@ -7,7 +7,16 @@
     "field-guides/"
   ],
   "revised_since_import": [
+    "essays/01-outcome-driven-development.md",
+    "essays/02-the-falling-marginal-cost-of-software.md",
+    "essays/03-the-code-supply-chain.md",
+    "essays/04-the-economics-of-engineering-quality.md",
+    "essays/05-the-rise-of-the-mini-founder.md",
+    "essays/06-measuring-engineering-in-the-ai-era.md",
+    "essays/07-the-power-law-of-human-talent.md",
     "essays/08-why-engineers-will-negotiate-like-professional-athletes.md",
-    "essays/10-the-ai-native-enterprise.md"
+    "essays/09-from-ai-assisted-to-ai-native.md",
+    "essays/10-the-ai-native-enterprise.md",
+    "essays/appendix-a-evidence-from-industry.md"
   ]
 }

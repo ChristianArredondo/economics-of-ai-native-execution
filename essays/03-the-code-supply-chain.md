@@ -4,6 +4,8 @@
 
 ---
 
+![A red probe inspects one of the components moving along a mechanical assembly line.](../brand/covers/plate-03.webp)
+
 *The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay III)*
 
 In April 1956, the Ideal X, a converted oil tanker, departed Newark, New Jersey, carrying 58 shipping containers bound for Houston, Texas.

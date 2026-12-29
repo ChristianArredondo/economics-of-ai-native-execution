@@ -4,6 +4,8 @@
 
 ---
 
+![A level beam balances machined components against a single calibrated weight.](../brand/covers/plate-04.webp)
+
 *The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay IV)*
 
 During the twentieth century, industrial manufacturers confronted a problem that would fundamentally change their understanding of production.
