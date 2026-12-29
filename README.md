@@ -2,7 +2,7 @@
 
 **When AI makes implementation cheaper, what becomes worth doing?**
 
-Ten essays and a research appendix by Christian Arredondo on how AI changes what software
+Ten essays and a research appendix by [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/) on how AI changes what software
 teams build, how they verify it, and who captures the value. Cheaper code can make
 previously marginal work worth doing. Verification, coordination, scarce judgment, and the
 time it takes to observe an outcome can still limit the return.
