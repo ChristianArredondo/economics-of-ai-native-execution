@@ -5,7 +5,8 @@
       "id": "01",
       "title": "Outcome-Driven Development: What Facebook Knew Before AI",
       "path": "essays/01-outcome-driven-development.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/outcome-driven-development-what-facebook",
+      "archive_url": "https://christianarredondo.build/writing/outcome-driven-development-what-facebook",
       "figures": [
         "images/essay-01/figure-01.webp",
         "images/essay-01/figure-02.webp",
@@ -27,7 +28,8 @@
       "id": "02",
       "title": "The Falling Marginal Cost of Software",
       "path": "essays/02-the-falling-marginal-cost-of-software.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/the-falling-marginal-cost-of-software",
+      "archive_url": "https://christianarredondo.build/writing/the-falling-marginal-cost-of-software",
       "figures": [
         "images/essay-02/figure-01.webp",
         "images/essay-02/figure-02.webp",
@@ -47,7 +49,8 @@
       "id": "03",
       "title": "The Code Supply Chain",
       "path": "essays/03-the-code-supply-chain.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/the-code-supply-chain",
+      "archive_url": "https://christianarredondo.build/writing/the-code-supply-chain",
       "figures": [
         "images/essay-03/figure-01.webp",
         "images/essay-03/figure-02.webp",
@@ -70,7 +73,8 @@
       "id": "04",
       "title": "The Economics of Engineering Quality",
       "path": "essays/04-the-economics-of-engineering-quality.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/the-economics-of-engineering-quality",
+      "archive_url": "https://christianarredondo.build/writing/the-economics-of-engineering-quality",
       "figures": [
         "images/essay-04/figure-01.webp",
         "images/essay-04/figure-02.webp",
@@ -93,7 +97,8 @@
       "id": "05",
       "title": "The Rise of the Mini-Founder",
       "path": "essays/05-the-rise-of-the-mini-founder.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/the-engineer-as-a-mini-founder",
+      "archive_url": "https://christianarredondo.build/writing/the-engineer-as-a-mini-founder",
       "figures": [
         "images/essay-05/figure-01.webp",
         "images/essay-05/figure-02.webp",
@@ -113,7 +118,8 @@
       "id": "06",
       "title": "Measuring Engineering in the AI Era",
       "path": "essays/06-measuring-engineering-in-the-ai-era.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/measuring-engineering-in-the-ai-era",
+      "archive_url": "https://christianarredondo.build/writing/measuring-engineering-in-the-ai-era",
       "figures": [
         "images/essay-06/figure-01.webp",
         "images/essay-06/figure-02.webp",
@@ -134,7 +140,8 @@
       "id": "07",
       "title": "The Power Law of Human Talent",
       "path": "essays/07-the-power-law-of-human-talent.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/the-power-law-of-human-talent",
+      "archive_url": "https://christianarredondo.build/writing/the-power-law-of-human-talent",
       "figures": [
         "images/essay-07/figure-01.webp",
         "images/essay-07/figure-02.webp",
@@ -152,7 +159,8 @@
       "id": "08",
       "title": "Why Engineers Will Negotiate Like Professional Athletes",
       "path": "essays/08-why-engineers-will-negotiate-like-professional-athletes.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/why-engineers-will-negotiate-like",
+      "archive_url": "https://christianarredondo.build/writing/why-engineers-will-negotiate-like",
       "figures": [
         "images/essay-08/figure-01.webp",
         "images/essay-08/figure-02.webp",
@@ -170,7 +178,8 @@
       "id": "09",
       "title": "From AI-Assisted to AI-Native",
       "path": "essays/09-from-ai-assisted-to-ai-native.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/from-ai-assisted-to-ai-native",
+      "archive_url": "https://christianarredondo.build/writing/from-ai-assisted-to-ai-native",
       "figures": [
         "images/essay-09/figure-01.webp",
         "images/essay-09/figure-02.webp",
@@ -188,7 +197,8 @@
       "id": "10",
       "title": "The AI-Native Enterprise",
       "path": "essays/10-the-ai-native-enterprise.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/the-ai-native-enterprise",
+      "archive_url": "https://christianarredondo.build/writing/the-ai-native-enterprise",
       "figures": [
         "images/essay-10/figure-01.webp",
         "images/essay-10/figure-02.webp",
@@ -206,7 +216,8 @@
       "id": "A",
       "title": "Appendix A — Evidence from Industry",
       "path": "essays/appendix-a-evidence-from-industry.md",
-      "published_url": null,
+      "published_url": "https://christianarredondo.substack.com/p/appendix-a-evidence-from-industry",
+      "archive_url": "https://christianarredondo.build/writing/appendix-a-evidence-from-industry",
       "figures": [],
       "cover": {
         "path": "brand/covers/plate-a.webp",

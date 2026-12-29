@@ -11,6 +11,10 @@ Original Substack publication dates are not changed by edits here.
   The brand kit in `brand/kit/` is original reference material and keeps the earlier name.
 - Added `edition.json` (series title) and `tools/check_edition.py`, which verifies the current
   edition against the baseline checksums without changing them.
+- Filled `published_url` in `catalog.json` for all 11 works with the original Substack posts,
+  and added `archive_url` for the copies at christianarredondo.build/writing. Each Substack
+  URL was taken from the archive page's "Read the full post" link and confirmed to load with
+  the matching title (checked 2026-12-29).
 - Added README with essay index, CHANGELOG and .gitignore.
 
 ## Baseline import — December 2026 edition

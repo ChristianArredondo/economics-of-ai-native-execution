@@ -12,6 +12,10 @@ time it takes to observe an outcome can still limit the return.
 
 ## Essays
 
+Originally published on [Substack](https://christianarredondo.substack.com); each entry in
+[`catalog.json`](catalog.json) links to its original post (`published_url`) and its archive copy
+(`archive_url`).
+
 ### Part I — The Economics of Software Production
 
 | | Essay | Question |
