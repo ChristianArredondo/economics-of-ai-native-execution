@@ -16,7 +16,7 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 
 ### Part I — The Economics of Software Production
 
-|     | Essay | Principle | Central question |
+|     | Essay | Economic principle | Central question |
 | --- | --- | --- | --- |
 | I | [Outcome-Driven Development: What Facebook Knew Before AI](essays/01-outcome-driven-development.md) | Direction | What should we build? |
 | II | [The Falling Marginal Cost of Software](essays/02-the-falling-marginal-cost-of-software.md) | Abundance | What becomes economically possible? |
@@ -25,7 +25,7 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 
 ### Part II — The Economics of Human Contribution
 
-|     | Essay | Principle | Central question |
+|     | Essay | Economic principle | Central question |
 | --- | --- | --- | --- |
 | V | [The Rise of the Mini-Founder](essays/05-the-rise-of-the-mini-founder.md) | Ownership | Who owns the economic outcome? |
 | VI | [Measuring Engineering in the AI Era](essays/06-measuring-engineering-in-the-ai-era.md) | Measurement | How do we know whether we created value? |
@@ -34,14 +34,14 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 
 ### Part III — The AI-Native Enterprise
 
-|     | Essay | Principle | Central question |
+|     | Essay | Economic principle | Central question |
 | --- | --- | --- | --- |
 | IX | [From AI-Assisted to AI-Native](essays/09-from-ai-assisted-to-ai-native.md) | Transformation | How should we change the way we work? |
 | X | [The AI-Native Enterprise](essays/10-the-ai-native-enterprise.md) | Allocation | How should the organization direct its resources? |
 
 ### Research
 
-|     | Essay | Principle | Central question |
+|     | Essay | Economic principle | Central question |
 | --- | --- | --- | --- |
 | A | [Appendix A — Evidence from Industry](essays/appendix-a-evidence-from-industry.md) | Evidence | How do we know whether the framework holds? |
 
