@@ -7,7 +7,6 @@
     "field-guides/"
   ],
   "revised_since_import": [
-    "brand/README.md",
     "essays/01-outcome-driven-development.md",
     "essays/02-the-falling-marginal-cost-of-software.md",
     "essays/03-the-code-supply-chain.md",
@@ -22,6 +21,7 @@
     "field-guides/outcome-review.md"
   ],
   "removed_since_import": [
+    "brand/README.md",
     "brand/kit/README.md",
     "brand/kit/artwork/plate-01-concentration-of-value.webp",
     "brand/kit/brand-guidelines.md",
@@ -32,5 +32,18 @@
     "brand/kit/templates/schematic.svg",
     "brand/kit/tokens/design-tokens.json",
     "brand/kit/tokens/theme.css"
-  ]
+  ],
+  "moved_since_import": {
+    "brand/covers/plate-01.webp": "essays/images/covers/plate-01.webp",
+    "brand/covers/plate-02.webp": "essays/images/covers/plate-02.webp",
+    "brand/covers/plate-03.webp": "essays/images/covers/plate-03.webp",
+    "brand/covers/plate-04.webp": "essays/images/covers/plate-04.webp",
+    "brand/covers/plate-05.webp": "essays/images/covers/plate-05.webp",
+    "brand/covers/plate-06.webp": "essays/images/covers/plate-06.webp",
+    "brand/covers/plate-07.webp": "essays/images/covers/plate-07.webp",
+    "brand/covers/plate-08.webp": "essays/images/covers/plate-08.webp",
+    "brand/covers/plate-09.webp": "essays/images/covers/plate-09.webp",
+    "brand/covers/plate-10.webp": "essays/images/covers/plate-10.webp",
+    "brand/covers/plate-a.webp": "essays/images/covers/plate-a.webp"
+  }
 }

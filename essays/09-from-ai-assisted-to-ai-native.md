@@ -2,7 +2,7 @@
 
 *The Organizational Architecture of Abundant Execution*
 
-![Belt-driven machines share an overhead shaft on the left, while individual motors power machines on the right.](../brand/covers/plate-09.webp)
+![Belt-driven machines share an overhead shaft on the left, while individual motors power machines on the right.](images/covers/plate-09.webp)
 
 **The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay IX)**
 

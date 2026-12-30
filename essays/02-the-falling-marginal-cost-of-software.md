@@ -2,7 +2,7 @@
 
 _When Code Stops Being Scarce_
 
-![A rotary press produces sheets of varied patterns, with one sheet highlighted in red.](../brand/covers/plate-02.webp)
+![A rotary press produces sheets of varied patterns, with one sheet highlighted in red.](images/covers/plate-02.webp)
 
 **The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay II)**
 

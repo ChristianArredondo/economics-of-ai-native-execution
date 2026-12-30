@@ -2,7 +2,7 @@
 
 *An empirical examination of the changing economics of software production*
 
-![A comparison microscope brings two specimens into view, one marked with a red dot.](../brand/covers/plate-a.webp)
+![A comparison microscope brings two specimens into view, one marked with a red dot.](images/covers/plate-a.webp)
 
 **The Economics of AI-Native Execution · Research Appendix · December 2026 edition**
 

@@ -2,7 +2,7 @@
 
 _Engineering in an Age of Abundant Code_
 
-![A red probe inspects one of the components moving along a mechanical assembly line.](../brand/covers/plate-03.webp)
+![A red probe inspects one of the components moving along a mechanical assembly line.](images/covers/plate-03.webp)
 
 **The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay III)**
 

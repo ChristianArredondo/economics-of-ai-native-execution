@@ -2,7 +2,7 @@
 
 *Will AI Turn 10x Engineers Into 100x Engineers?*
 
-![Three levers move pointers by different amounts on separate scales.](../brand/covers/plate-07.webp)
+![Three levers move pointers by different amounts on separate scales.](images/covers/plate-07.webp)
 
 **The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VII)**
 

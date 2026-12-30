@@ -2,7 +2,7 @@
 
 *From Engineering Activity to Economic Contribution*
 
-![A mechanical recorder traces a rising line on a rotating paper drum.](../brand/covers/plate-06.webp)
+![A mechanical recorder traces a rising line on a rotating paper drum.](images/covers/plate-06.webp)
 
 **The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VI)**
 

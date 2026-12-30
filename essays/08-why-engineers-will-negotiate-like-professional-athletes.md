@@ -2,7 +2,7 @@
 
 *Bargaining Power and the Economics of Employment in the AI Era*
 
-![A screw press stamps a laurel wreath onto a red wax seal.](../brand/covers/plate-08.webp)
+![A screw press stamps a laurel wreath onto a red wax seal.](images/covers/plate-08.webp)
 
 **The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VIII)**
 

@@ -2,7 +2,7 @@
 
 *Balancing Production and Assurance in the AI Era*
 
-![A level beam balances machined components against a single calibrated weight.](../brand/covers/plate-04.webp)
+![A level beam balances machined components against a single calibrated weight.](images/covers/plate-04.webp)
 
 **The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay IV)**
 

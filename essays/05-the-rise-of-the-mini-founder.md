@@ -2,7 +2,7 @@
 
 *The Convergence of Engineering, Product, and Business*
 
-![Several geared shafts converge at a red coupling and drive one output shaft.](../brand/covers/plate-05.webp)
+![Several geared shafts converge at a red coupling and drive one output shaft.](images/covers/plate-05.webp)
 
 **The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay V)**
 

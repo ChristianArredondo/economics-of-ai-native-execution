@@ -2,7 +2,7 @@
 
 *The Allocation of Intelligence, Execution, and Economic Value*
 
-![Three geared modules connect to a single measuring dial.](../brand/covers/plate-10.webp)
+![Three geared modules connect to a single measuring dial.](images/covers/plate-10.webp)
 
 **The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay X)**
 

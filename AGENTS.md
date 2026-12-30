@@ -20,12 +20,12 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 
 ## Maintaining this repository
 
-- **One file per work.** Essays live in `essays/`, figures in `essays/images/essay-NN/`. Keep essay
+- **One file per work.** Essays live in `essays/`, figures in `essays/images/essay-NN/`, cover plates in `essays/images/covers/`. Keep essay
   IDs, file paths, figure paths and headings stable; other pages link to them.
 - **Run the edition check** after any change to an imported file:
   `python3 tools/check_edition.py`. It verifies every imported file against the baseline checksums,
   allowing only the series rename and files declared in `edition.json` under
-  `revised_since_import` or `removed_since_import`. Never edit `import-sha256.json` to make a check pass.
+  `revised_since_import`, `moved_since_import` or `removed_since_import`. Never edit `import-sha256.json` to make a check pass.
   `tools/check_import.py` verifies the original import only and is expected to fail now.
 - **Series title** is set in `edition.json`. Never replace the ordinary word "execution" globally.
 - **Changelog:** log only changes readers care about (essay content, numbers, titles, terminology,
