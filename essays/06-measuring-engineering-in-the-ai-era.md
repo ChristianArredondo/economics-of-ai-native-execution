@@ -210,7 +210,7 @@ In Essay I, I introduced three complementary measures of engineering flow:
 
 - Feature Time to Code Complete (FTTCC).
 - Feature Time to Ship (FTTS).
-- Feature Time to Validated Outcome (FTVO).
+- Feature Time to Validated Outcome (FTTVO).
 
 Together, these measures distinguish between the production of software, its delivery, and the acquisition of economically meaningful evidence.
 
@@ -234,7 +234,7 @@ FTTS = t_s - t_0
 $$
 
 $$
-FTVO = t_v - t_0
+FTTVO = t_v - t_0
 $$
 
 The clocks share a common starting point.
@@ -1062,7 +1062,7 @@ The adoption of AI is itself an economic hypothesis.
 
 It should be evaluated through the same outcome-driven methodology applied to other organizational investments.
 
-![Median FTVO falls from 40 to 30 to 24 days across three phases. The comparison alone cannot establish causality.](images/essay-06/figure-06.webp)
+![Median FTTVO falls from 40 to 30 to 24 days across three phases. The comparison alone cannot establish causality.](images/essay-06/figure-06.webp)
 
 *Figure 6 — Measuring the transformation. Establishing a baseline and separately instrumenting engineering improvements and AI-enabled interventions can help organizations understand the mechanisms contributing to productivity gains.*
 

@@ -5,6 +5,9 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Renamed the abbreviation FTVO to FTTVO (Feature Time to Validated Outcome) in Essays I, III
+  and VI, for consistency with FTTCC and FTTS. Figures 1.5, 3.8, 6.2 and 6.6 still show FTVO
+  in the artwork until they are regenerated.
 - Essay VI §4 now credits Essay I (not Essay III) with introducing the three clocks.
 - Replaced outdated essay titles with the current ones: "The Engineer as a Mini-Founder" is now
   "The Rise of the Mini-Founder" (Essays IV and VI navigation, Essay X table, Appendix A table),

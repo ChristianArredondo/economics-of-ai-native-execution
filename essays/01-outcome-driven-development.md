@@ -509,7 +509,7 @@ In an outcome-driven engineering organization, we should distinguish between thr
 
 - **Feature Time to Code Complete (FTTCC):** The elapsed time between prioritizing an initiative and completing its implementation.
 - **Feature Time to Ship (FTTS):** The elapsed time between prioritizing an initiative and making it available to its intended initial audience.
-- **Feature Time to Validated Outcome (FTVO):** The elapsed time between prioritizing an initiative and obtaining sufficient evidence to evaluate its intended outcome.
+- **Feature Time to Validated Outcome (FTTVO):** The elapsed time between prioritizing an initiative and obtaining sufficient evidence to evaluate its intended outcome.
 
 Each measures a different layer of organizational capability.
 
@@ -517,7 +517,7 @@ FTTCC measures implementation latency.
 
 FTTS measures delivery latency.
 
-FTVO measures learning and validation latency.
+FTTVO measures learning and validation latency.
 
 ![Three intervals begin at prioritization and end at code completion, delivery and outcome evaluation respectively.](images/essay-01/figure-05.webp)
 

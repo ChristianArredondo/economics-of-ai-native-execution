@@ -803,14 +803,14 @@ FTTS = t_s - t_0
 $$
 
 $$
-FTVO = t_v - t_0
+FTTVO = t_v - t_0
 $$
 
 Where:
 
 - `FTTCC` represents Feature Time to Code Complete, the elapsed time between prioritization and implementation completion.
 - `FTTS` represents Feature Time to Ship, the elapsed time between prioritization and delivery to the intended initial audience.
-- `FTVO` represents Feature Time to Validated Outcome, the elapsed time between prioritization and the availability of sufficient evidence to evaluate the intended outcome.
+- `FTTVO` represents Feature Time to Validated Outcome, the elapsed time between prioritization and the availability of sufficient evidence to evaluate the intended outcome.
 
 The three measures capture implementation latency, delivery latency, and learning latency.
 
@@ -821,7 +821,7 @@ $$
 $$
 
 $$
-\text{Post-delivery learning latency} = FTVO - FTTS
+\text{Post-delivery learning latency} = FTTVO - FTTS
 $$
 
 Where:
