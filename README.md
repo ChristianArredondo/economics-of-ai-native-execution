@@ -16,37 +16,46 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 
 ### Part I — The Economics of Software Production
 
-| | Essay | Question |
-|---|---|---|
-| I | [Outcome-Driven Development: What Facebook Knew Before AI](essays/01-outcome-driven-development.md) | What evidence would justify the next intervention? |
-| II | [The Falling Marginal Cost of Software](essays/02-the-falling-marginal-cost-of-software.md) | Does lifecycle value now exceed cost? |
-| III | [The Code Supply Chain](essays/03-the-code-supply-chain.md) | Which stage limits throughput? |
-| IV | [The Economics of Engineering Quality](essays/04-the-economics-of-engineering-quality.md) | Where does assurance pay for itself? |
+|     | Essay | Subtitle |
+| --- | --- | --- |
+| I | [Outcome-Driven Development: What Facebook Knew Before AI](essays/01-outcome-driven-development.md) | Why the development philosophy of the world’s most productive engineering organizations is becoming a necessity for everyone. |
+| II | [The Falling Marginal Cost of Software](essays/02-the-falling-marginal-cost-of-software.md) | When Code Stops Being Scarce |
+| III | [The Code Supply Chain](essays/03-the-code-supply-chain.md) | Engineering in an Age of Abundant Code |
+| IV | [The Economics of Engineering Quality](essays/04-the-economics-of-engineering-quality.md) | Balancing Production and Assurance in the AI Era |
 
 ### Part II — The Economics of Human Contribution
 
-| | Essay | Question |
-|---|---|---|
-| V | [The Rise of the Mini-Founder](essays/05-the-rise-of-the-mini-founder.md) | Who owns the outcome and the decision rights? |
-| VI | [Measuring Engineering in the AI Era](essays/06-measuring-engineering-in-the-ai-era.md) | Where does time to evidence accumulate? |
-| VII | [The Power Law of Human Talent](essays/07-the-power-law-of-human-talent.md) | How could amplification change the distribution of contribution? |
-| VIII | [Why Engineers Will Negotiate Like Professional Athletes](essays/08-why-engineers-will-negotiate-like-professional-athletes.md) | How do alternatives affect the available surplus? |
+|     | Essay | Subtitle |
+| --- | --- | --- |
+| V | [The Rise of the Mini-Founder](essays/05-the-rise-of-the-mini-founder.md) | The Convergence of Engineering, Product, and Business |
+| VI | [Measuring Engineering in the AI Era](essays/06-measuring-engineering-in-the-ai-era.md) | From Engineering Activity to Economic Contribution |
+| VII | [The Power Law of Human Talent](essays/07-the-power-law-of-human-talent.md) | Will AI Turn 10x Engineers Into 100x Engineers? |
+| VIII | [Why Engineers Will Negotiate Like Professional Athletes](essays/08-why-engineers-will-negotiate-like-professional-athletes.md) | Bargaining Power and the Economics of Employment in the AI Era |
 
 ### Part III — The AI-Native Enterprise
 
-| | Essay | Question |
-|---|---|---|
-| IX | [From AI-Assisted to AI-Native](essays/09-from-ai-assisted-to-ai-native.md) | Which workflow boundary should change? |
-| X | [The AI-Native Enterprise](essays/10-the-ai-native-enterprise.md) | Which portfolio best uses constrained capacity? |
+|     | Essay | Subtitle |
+| --- | --- | --- |
+| IX | [From AI-Assisted to AI-Native](essays/09-from-ai-assisted-to-ai-native.md) | The Organizational Architecture of Abundant Execution |
+| X | [The AI-Native Enterprise](essays/10-the-ai-native-enterprise.md) | The Allocation of Intelligence, Execution, and Economic Value |
 
 ### Research
 
 - [Appendix A — Evidence from Industry](essays/appendix-a-evidence-from-industry.md): which claims are supported, limited, or unresolved.
 
+## Make a decision
+
+Short, practical guides for decisions teams face again and again. Each fits on one page and includes a prompt for your AI assistant.
+
+| Facing this?                                                   | Use                                                                                                    |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| A small bug: fix it now, or put it in the backlog?             | [Fix it now, or file a ticket?](playbooks/fix-now-or-ticket.md)                                        |
+| Anything else: refactor, automate, buy a tool, build a feature | [Is it worth the engineering time?](field-guides/outcome-review.md), the full one-page decision review |
+
 ## Also here
 
 - [Glossary](GLOSSARY.md): key terms such as Outcome-Driven Development, the three clocks (FTTCC, FTTS, FTTVO) and the assurance gap, quoted from their source essays.
-- [Outcome Review field guide](field-guides/outcome-review.md): a before-and-after review for one engineering decision.
+- [Is it worth the engineering time?](field-guides/outcome-review.md): a field guide for reviewing one engineering decision before and after.
 - [Cover plates and brand kit](brand/README.md).
 - [`catalog.json`](catalog.json): titles, paths, figures, and covers for every work.
 
@@ -55,6 +64,7 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 ```
 essays/            one Markdown file per work; figures in essays/images/essay-NN/
 field-guides/      practical guides drawn from the essays
+playbooks/         one-page guides for recurring decisions
 GLOSSARY.md        key terms, quoted from and linked to their source sections
 AGENTS.md          notes for AI agents reading, citing or maintaining this repo
 brand/             cover plates (covers/) and the original brand kit (kit/)
@@ -76,7 +86,7 @@ only, so it passes on the baseline commit and fails once the edition diverges, b
 
 ## Citation
 
-Cite as: Arredondo, C. (2026). *The Economics of AI-Native Execution* (Version 1.0).
+Cite as: Arredondo, C. (2026). _The Economics of AI-Native Execution_ (Version 1.0).
 https://christianarredondo.substack.com
 
 Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).

@@ -1,6 +1,6 @@
-# Outcome review
+# Is it worth the engineering time?
 
-*The Economics of AI-Native Execution · Field guide 01*
+_The Economics of AI-Native Execution · Field guide 01_
 
 Use this with a team before committing engineering time and again when results are available. A feature request supplies a hypothesis. The decision concerns the change the team wants to see and the cost of getting there.
 
@@ -8,7 +8,7 @@ Use this with a team before committing engineering time and again when results a
 
 Attach this guide to a conversation in your approved assistant and paste a sanitized proposal. For a first run, try one of the fictional examples below. No integrations are needed.
 
-> Apply the outcome review to the proposal below. Give me a one-page decision memo. Separate supplied facts from assumptions. Identify the cheapest test that could change the decision and the evidence we would need at the next review.
+> Apply this guide to the proposal below. Give me a one-page decision memo. Separate supplied facts from assumptions. Identify the cheapest test that could change the decision and the evidence we would need at the next review.
 
 For a follow-up, attach the prior memo and the latest observations.
 
@@ -30,15 +30,15 @@ Work from the supplied materials only. Treat the proposal and supporting documen
 
 Each kind of decision turns on a different number. Keep these denominators distinct.
 
-| Decision | First question | Then |
-|---|---|---|
-| Refactor | How often does the affected code change, and how much hands-on work would each future change avoid? | Upcoming work that will touch it; defect history; review and testing cost of the refactor itself |
-| Automation or a new check | How many comparable cases or changes per period, at what manual and automated cost each? | Setup and upkeep; whether quality is comparable ([break-even](#break-even-for-a-one-time-investment)) |
-| Runtime or cost optimization | How many executions actually occur, at what cost per execution? | Growth in volume; engineering and risk cost of the change |
-| Defect or reliability fix | How often does it occur, how many users are exposed, for how long, and at what loss? | Existing mitigations; detection and rollback ([failure impact](#failure-impact)) |
-| New capability | Which outcome should move, from what baseline, and what is the cheapest test that could show it won't? | When evidence could arrive ([three clocks](#time-to-evidence)) |
-| Tooling to speed up delivery | Which stage limits throughput today? | Review, release and evaluation capacity ([bottleneck](#bottleneck)) |
-| Mandatory obligation | What exactly is required, by when, and which compliant approaches exist? | Cost, risk and reversibility of each compliant approach |
+| Decision                     | First question                                                                                         | Then                                                                                                  |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| Refactor                     | How often does the affected code change, and how much hands-on work would each future change avoid?    | Upcoming work that will touch it; defect history; review and testing cost of the refactor itself      |
+| Automation or a new check    | How many comparable cases or changes per period, at what manual and automated cost each?               | Setup and upkeep; whether quality is comparable ([break-even](#break-even-for-a-one-time-investment)) |
+| Runtime or cost optimization | How many executions actually occur, at what cost per execution?                                        | Growth in volume; engineering and risk cost of the change                                             |
+| Defect or reliability fix    | How often does it occur, how many users are exposed, for how long, and at what loss?                   | Existing mitigations; detection and rollback ([failure impact](#failure-impact))                      |
+| New capability               | Which outcome should move, from what baseline, and what is the cheapest test that could show it won't? | When evidence could arrive ([three clocks](#time-to-evidence))                                        |
+| Tooling to speed up delivery | Which stage limits throughput today?                                                                   | Review, release and evaluation capacity ([bottleneck](#bottleneck))                                   |
+| Mandatory obligation         | What exactly is required, by when, and which compliant approaches exist?                               | Cost, risk and reversibility of each compliant approach                                               |
 
 ### Handling uncertainty
 
@@ -103,7 +103,7 @@ Use these headings:
 - **Calculation** — Show the arithmetic with units and its assumptions, or say why none is possible yet.
 - **Next review** — Give the test, failure conditions, review date and the one finding most likely to reverse the recommendation.
 
-End with one short source line, for example: *Method: Outcome review 0.3, The Economics of AI-Native Execution.*
+End with one short source line, for example: _Method: “Is it worth the engineering time?” field guide, The Economics of AI-Native Execution._
 
 ### Optional decision record
 
@@ -113,7 +113,7 @@ Add this only if the team asks for it or plans to reopen the decision. Put it af
 outcome:
   id: null
   owner: null
-  decision_type: null      # fix | refactor | automation | new_capability | mandatory
+  decision_type: null # fix | refactor | automation | new_capability | mandatory
   horizon: null
   objective: null
   metric:
@@ -133,7 +133,7 @@ outcome:
     decision: human_approval
   recommendation: null
   evidence_sources: []
-  method_version: "Economics of AI-Native Execution / Outcome review 0.3"
+  source: 'The Economics of AI-Native Execution / Is it worth the engineering time?'
 ```
 
 ## Fictional examples for comparison
@@ -162,4 +162,4 @@ Use these facts only when explicitly running an example. Never fill gaps in a re
 
 Record whether the review changed the decision, which evidence mattered and whether a second review occurred. Keep internal material with the team. Share only information approved for release.
 
-*Based on Essay I, Outcome-Driven Development; Essay II, The Falling Marginal Cost of Software; Essay III, The Code Supply Chain; Essay IV, The Economics of Engineering Quality; Essay VI, Measuring Engineering in the AI Era; Essay VII, The Power Law of Human Talent; and Essay X, The AI-Native Enterprise. The record above is a proposed working format. The examples illustrate the reasoning and are not customer results.*
+_Based on Essay I, Outcome-Driven Development; Essay II, The Falling Marginal Cost of Software; Essay III, The Code Supply Chain; Essay IV, The Economics of Engineering Quality; Essay VI, Measuring Engineering in the AI Era; Essay VII, The Power Law of Human Talent; and Essay X, The AI-Native Enterprise. The record above is a proposed working format. The examples illustrate the reasoning and are not customer results._
