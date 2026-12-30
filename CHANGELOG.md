@@ -16,7 +16,7 @@ dates are unchanged.
 - **Essay IV §5:** the reusable-assurance example now uses a $15,000 setup cost, with break-even at
   about 84 changes, matching Figure 4. It previously used $20,000 and about 112 changes.
 - **Essays VIII and X** now point to Appendix A, like the other essays.
-- **Field guide renamed** from _Outcome review_ to _[Is it worth the engineering time?](field-guides/outcome-review.md)_.
+- **Field guide renamed** from _Outcome review_ to _[Is it worth the engineering time?](field-guides/outcome-review.md)_. Its "Counting benefits" section now asks for benefits in the team's own decision terms, such as top-line, mid-line and ground-level metrics.
 - **New [glossary](GLOSSARY.md)** of key terms, quoted from the essays and linked to their sources.
 
 ## December 2026 edition
