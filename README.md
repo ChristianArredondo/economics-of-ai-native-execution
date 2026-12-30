@@ -55,7 +55,6 @@ Short, practical guides for decisions teams face again and again. Each fits on o
 ## Also here
 
 - [Glossary](GLOSSARY.md): key terms such as Outcome-Driven Development, the three clocks (FTTCC, FTTS, FTTVO) and the assurance gap, quoted from their source essays.
-- [Is it worth the engineering time?](field-guides/outcome-review.md): a field guide for reviewing one engineering decision before and after.
 - [Cover plates and brand kit](brand/README.md).
 - [`catalog.json`](catalog.json): titles, paths, figures, and covers for every work.
 
