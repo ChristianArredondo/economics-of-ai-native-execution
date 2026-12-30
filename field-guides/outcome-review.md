@@ -1,6 +1,6 @@
 # Outcome review
 
-*The Economics of AI-Native Execution · Christian Arredondo · Field guide 01 · Pilot edition 0.3*
+*The Economics of AI-Native Execution · Field guide 01 · Pilot edition 0.3*
 
 Use this with a team before committing engineering time and again when results are available. A feature request supplies a hypothesis. The decision concerns the change the team wants to see and the cost of getting there.
 
@@ -103,7 +103,7 @@ Use these headings:
 - **Calculation** — Show the arithmetic with units and its assumptions, or say why none is possible yet.
 - **Next review** — Give the test, failure conditions, review date and the one finding most likely to reverse the recommendation.
 
-End with one short source line, for example: *Method: Outcome review 0.3, The Economics of AI-Native Execution (Christian Arredondo).*
+End with one short source line, for example: *Method: Outcome review 0.3, The Economics of AI-Native Execution.*
 
 ### Optional decision record
 
