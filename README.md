@@ -89,10 +89,8 @@ only, so it passes on the baseline commit and fails once the edition diverges, b
 
 ## Citation
 
-Cite as: Arredondo, C. (2026). _The Economics of AI-Native Execution_ (Version 1.0).
-https://christianarredondo.substack.com
-
-Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
+Use **Cite this repository** in the sidebar on GitHub for APA or BibTeX, or see
+[`CITATION.cff`](CITATION.cff).
 
 ## Contribute
 

@@ -35,7 +35,7 @@ aren't free to share. A described, anonymized case is just as useful.
 
 ## What happens next
 
-Christian reads every submission and labels it, for example `needs-info`, or closes it with a short
+Every submission is read and labeled, for example `needs-info`, or closed with a short
 reason. Accepted changes go into the essays and the [changelog](CHANGELOG.md), with credit if you
 want it. There's no guaranteed response time.
 
