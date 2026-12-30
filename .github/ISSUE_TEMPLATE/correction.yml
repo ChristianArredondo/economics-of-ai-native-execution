@@ -1,0 +1,37 @@
+name: Report an error
+description: Typos, wrong numbers or math, misquotes, broken links or sources.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: textarea
+    id: finding
+    attributes:
+      label: What's wrong?
+      description: Paste the text or describe the problem, and what it should say if you know.
+    validations:
+      required: true
+  - type: dropdown
+    id: essay
+    attributes:
+      label: Where?
+      options:
+        - "Not sure / several"
+        - "I — Outcome-Driven Development"
+        - "II — The Falling Marginal Cost of Software"
+        - "III — The Code Supply Chain"
+        - "IV — The Economics of Engineering Quality"
+        - "V — The Rise of the Mini-Founder"
+        - "VI — Measuring Engineering in the AI Era"
+        - "VII — The Power Law of Human Talent"
+        - "VIII — Why Engineers Will Negotiate Like Professional Athletes"
+        - "IX — From AI-Assisted to AI-Native"
+        - "X — The AI-Native Enterprise"
+        - "Appendix A — Evidence from Industry"
+        - "Glossary or field guide"
+    validations:
+      required: false
+  - type: input
+    id: location
+    attributes:
+      label: Section, figure or link (optional)
+      placeholder: "e.g. §4, Figure 2, or the URL"

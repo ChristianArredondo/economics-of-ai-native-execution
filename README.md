@@ -56,6 +56,7 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 essays/            one Markdown file per work; figures in essays/images/essay-NN/
 field-guides/      practical guides drawn from the essays
 GLOSSARY.md        key terms, quoted from and linked to their source sections
+AGENTS.md          notes for AI agents reading, citing or maintaining this repo
 brand/             cover plates (covers/) and the original brand kit (kit/)
 catalog.json       machine-readable index of the works
 edition.json       series title for this edition and the baseline it derives from
@@ -80,10 +81,17 @@ https://christianarredondo.substack.com
 
 Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 
-## Feedback
+## Contribute
 
-Counterexamples, corrections, and reports of where an argument fails are welcome.
-A reporting channel will be added before public release.
+The framework is unfinished, and the most useful contribution is showing where it's wrong, unclear or untested.
+
+- [**Share a counterexample**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=counterexample.yml): a case where the framework didn't hold
+- [**Report an error**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=correction.yml): typos, numbers, quotes or links
+- [**Suggest evidence**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=evidence.yml): research that supports or challenges a claim
+- [**Start a conversation**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions): questions and other interpretations
+
+No GitHub account? Comment on [Substack](https://christianarredondo.substack.com) or reply to any newsletter email.
+More in [CONTRIBUTING.md](CONTRIBUTING.md); problems already being fixed are in [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
 ## Author and license
 

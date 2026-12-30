@@ -1,0 +1,46 @@
+name: Suggest evidence
+description: A study, dataset or report that supports or challenges a claim.
+title: "Evidence: "
+labels: ["evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: Only the first two boxes are required. Evidence that challenges a claim is as welcome as evidence that supports it.
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link, or full citation if there's no link.
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: What does it show, and which claim does it bear on?
+    validations:
+      required: true
+  - type: dropdown
+    id: essay
+    attributes:
+      label: Which essay?
+      options:
+        - "Not sure / several"
+        - "I — Outcome-Driven Development"
+        - "II — The Falling Marginal Cost of Software"
+        - "III — The Code Supply Chain"
+        - "IV — The Economics of Engineering Quality"
+        - "V — The Rise of the Mini-Founder"
+        - "VI — Measuring Engineering in the AI Era"
+        - "VII — The Power Law of Human Talent"
+        - "VIII — Why Engineers Will Negotiate Like Professional Athletes"
+        - "IX — From AI-Assisted to AI-Native"
+        - "X — The AI-Native Enterprise"
+        - "Appendix A — Evidence from Industry"
+        - "Glossary or field guide"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Study details (optional)
+      description: Time period, what was measured and out of what total, study design, who was studied, and limitations.

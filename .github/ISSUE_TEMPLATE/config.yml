@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Start a conversation
+    url: https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions
+    about: Open-ended critique, questions or alternative interpretations.
+  - name: No GitHub account? Comment on Substack
+    url: https://christianarredondo.substack.com
+    about: Comment on the relevant essay, or reply to any newsletter email.

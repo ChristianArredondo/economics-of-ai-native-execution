@@ -1,0 +1,51 @@
+name: Share a counterexample
+description: A real case where the framework's reasoning or prediction didn't hold.
+title: "Counterexample: "
+labels: ["counterexample"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing the ideas against reality. Only the first box is required; a rough note is fine.
+        Please leave out confidential details such as employer names, customer data or internal numbers you can't share.
+  - type: textarea
+    id: finding
+    attributes:
+      label: What happened?
+      description: The decision or situation, and where the framework's reasoning didn't match what you saw.
+    validations:
+      required: true
+  - type: dropdown
+    id: essay
+    attributes:
+      label: Which essay?
+      options:
+        - "Not sure / several"
+        - "I — Outcome-Driven Development"
+        - "II — The Falling Marginal Cost of Software"
+        - "III — The Code Supply Chain"
+        - "IV — The Economics of Engineering Quality"
+        - "V — The Rise of the Mini-Founder"
+        - "VI — Measuring Engineering in the AI Era"
+        - "VII — The Power Law of Human Talent"
+        - "VIII — Why Engineers Will Negotiate Like Professional Athletes"
+        - "IX — From AI-Assisted to AI-Native"
+        - "X — The AI-Native Enterprise"
+        - "Appendix A — Evidence from Industry"
+        - "Glossary or field guide"
+    validations:
+      required: false
+  - type: textarea
+    id: claim
+    attributes:
+      label: Which claim does it test?
+      description: Quote or paraphrase the sentence, model or prediction.
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Numbers or evidence (optional)
+      description: Volumes, costs, times, outcomes, and how they were measured. Approximate is fine; say so.
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Why do you think it differed? (optional)
