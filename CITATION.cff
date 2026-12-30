@@ -11,6 +11,7 @@ authors:
     given-names: Christian
     orcid: "https://orcid.org/0009-0002-4002-523X"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25799932
 version: "1.1"
 date-released: 2026-12-30
 url: "https://github.com/ChristianArredondo/economics-of-ai-native-execution"
@@ -29,6 +30,7 @@ preferred-citation:
       given-names: Christian
       orcid: "https://orcid.org/0009-0002-4002-523X"
   version: "1.1"
+  doi: 10.5281/zenodo.25799932
   year: 2026
   month: 12
   url: "https://github.com/ChristianArredondo/economics-of-ai-native-execution"

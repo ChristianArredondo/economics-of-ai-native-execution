@@ -27,6 +27,7 @@ Cite the essay and section you rely on. Treat predictions in the essays as hypot
 ## Optional
 
 - [catalog.json](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/catalog.json): machine-readable index of titles, paths, principles, questions, figures and published URLs
+- [DOI](https://doi.org/10.5281/zenodo.25799932): permanent identifier for citing the series (Zenodo)
 - [CITATION.cff](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/CITATION.cff): citation metadata
 - [AGENTS.md](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/AGENTS.md): notes for AI agents reading, citing or maintaining the repository
 - [Repository](https://github.com/ChristianArredondo/economics-of-ai-native-execution)

@@ -91,8 +91,11 @@ only, so it passes on the baseline commit and fails once the edition diverges, b
 
 ## Citation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799932.svg)](https://doi.org/10.5281/zenodo.25799932)
+
 Use **Cite this repository** in the sidebar on GitHub for APA or BibTeX, or see
-[`CITATION.cff`](CITATION.cff).
+[`CITATION.cff`](CITATION.cff). The DOI always resolves to the latest version; each release on
+[Zenodo](https://doi.org/10.5281/zenodo.25799932) also has its own.
 
 ## Contribute
 
