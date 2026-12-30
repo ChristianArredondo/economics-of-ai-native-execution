@@ -171,7 +171,7 @@ The table below records how far the evidence in this edition reaches. Each row r
 | II · The Falling Marginal Cost of Software | The evidence is mixed. Expanded output in several teams coexists with a measured slowdown in METR’s setting. |
 | III · The Code Supply Chain | Eve and Grok Bot document shared production environments. Their net operating savings remain unmeasured here. |
 | IV · The Economics of Engineering Quality | Grok Bot and Linear illustrate how verification and review can change with volume. The full costs of failure and prevention are missing. |
-| V · The Engineer as a Mini-Founder | Linear documents cross-functional authorship. The extent of delegated product authority remains unclear. |
+| V · The Rise of the Mini-Founder | Linear documents cross-functional authorship. The extent of delegated product authority remains unclear. |
 | VI · Measuring Engineering in the AI Era | METR directly documents a gap between perceived and measured performance. The value of exploratory work requires evidence about subsequent decisions. |
 | VII · The Power Law of Human Talent | No case here establishes the distribution of individual economic contribution. |
 | VIII · Why Engineers Will Negotiate Like Professional Athletes | No case here directly examines employment guarantees, bargaining power, or negotiated buyouts. |

@@ -62,7 +62,7 @@ The enterprise-level problem is to integrate these changes.
 | II — The Falling Marginal Cost of Software | Cheaper execution expands the feasible opportunity set. | Reconsider which opportunities justify investment. |
 | III — The Code Supply Chain | Production must be managed as an end-to-end system. | Build reusable mechanisms for trustworthy delivery. |
 | IV — The Economics of Engineering Quality | Assurance enables economically usable productive capacity. | Treat quality and verification as productive investments. |
-| V — The Engineer as a Mini-Founder | Individuals can exercise broader outcome responsibility. | Delegate economically meaningful objectives within explicit boundaries. |
+| V — The Rise of the Mini-Founder | Individuals can exercise broader outcome responsibility. | Delegate economically meaningful objectives within explicit boundaries. |
 | VI — Measuring Engineering in the AI Era | Activity, delivery, and economic impact are distinguishable. | Evaluate evidence, including uncertainty and the cost of obtaining it. |
 | VII — The Power Law of Human Talent | Execution capability and economic contribution may be distributed differently. | Recognize differentiated contribution without ignoring complementary capabilities. |
 | VIII — Why Engineers Will Negotiate Like Professional Athletes | Value creation, bargaining power, and value capture are distinct. | Structure incentives and commitments around durable economic contribution. |

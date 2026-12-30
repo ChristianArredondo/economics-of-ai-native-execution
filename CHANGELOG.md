@@ -5,6 +5,10 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Replaced outdated essay titles with the current ones: "The Engineer as a Mini-Founder" is now
+  "The Rise of the Mini-Founder" (Essays IV and VI navigation, Essay X table, Appendix A table),
+  and "The Power Law of Human Talent in the AI Era" is now "The Power Law of Human Talent"
+  (Essay VI navigation). The Essay V URL slug `the-engineer-as-a-mini-founder` is unchanged.
 - Linked each essay's Previous/Next lines to the neighbouring essay in this repository
   (Essay I's Next link previously pointed to Substack). Link text is unchanged.
 - Added each work's cover plate from `brand/covers/` at the top of the essay, above the series

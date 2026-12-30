@@ -1111,4 +1111,4 @@ Appendix A — Evidence from Industry collects the case studies, counterevidence
 
 *Previous: [The Code Supply Chain — Engineering in an Age of Abundant Code](03-the-code-supply-chain.md).*
 
-*Next: [The Engineer as a Mini-Founder — The Convergence of Engineering, Product, and Business](05-the-rise-of-the-mini-founder.md).*
+*Next: [The Rise of the Mini-Founder — The Convergence of Engineering, Product, and Business](05-the-rise-of-the-mini-founder.md).*
