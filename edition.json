@@ -20,5 +20,17 @@
     "essays/10-the-ai-native-enterprise.md",
     "essays/appendix-a-evidence-from-industry.md",
     "field-guides/outcome-review.md"
+  ],
+  "removed_since_import": [
+    "brand/kit/README.md",
+    "brand/kit/artwork/plate-01-concentration-of-value.webp",
+    "brand/kit/brand-guidelines.md",
+    "brand/kit/illustration-guidelines.md",
+    "brand/kit/plate-registry.md",
+    "brand/kit/templates/cover.svg",
+    "brand/kit/templates/figure.svg",
+    "brand/kit/templates/schematic.svg",
+    "brand/kit/tokens/design-tokens.json",
+    "brand/kit/tokens/theme.css"
   ]
 }

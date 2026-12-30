@@ -57,7 +57,7 @@ Short, practical guides for decisions teams face again and again. Each fits on o
 ## Also here
 
 - [Glossary](GLOSSARY.md): key terms such as Outcome-Driven Development, the three clocks (FTTCC, FTTS, FTTVO) and the assurance gap, quoted from their source essays.
-- [Cover plates and brand kit](brand/README.md).
+- [Cover plates](brand/README.md): every plate, linked to the essay that explains it.
 - [`catalog.json`](catalog.json): titles, paths, figures, and covers for every work.
 
 ## Repository layout
@@ -68,7 +68,7 @@ field-guides/      practical guides drawn from the essays
 playbooks/         one-page guides for recurring decisions
 GLOSSARY.md        key terms, quoted from and linked to their source sections
 AGENTS.md          notes for AI agents reading, citing or maintaining this repo
-brand/             cover plates (covers/) and the original brand kit (kit/)
+brand/             cover plates (covers/) and their index
 catalog.json       machine-readable index of the works
 edition.json       series title for this edition and the baseline it derives from
 import-sha256.json checksums of the baseline import (provenance; never refreshed)
@@ -82,7 +82,7 @@ python3 tools/check_edition.py
 ```
 
 This confirms every imported file matches the baseline apart from the series title and any
-revisions declared in `edition.json`. `tools/check_import.py` verifies the original baseline
+revisions and removals declared in `edition.json`. `tools/check_import.py` verifies the original baseline
 only, so it passes on the baseline commit and fails once the edition diverges, by design.
 
 ## Citation

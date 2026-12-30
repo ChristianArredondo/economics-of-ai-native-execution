@@ -1,6 +1,6 @@
 # Cover plates
 
-Use this index for final artwork. Each essay explains its plate in an **About the cover** section near the end. The original [kit registry](kit/plate-registry.md) records earlier concepts. Its Plate I is a separate reference copy. Use the [guidelines](kit/brand-guidelines.md), [illustration notes](kit/illustration-guidelines.md), tokens and SVG templates in the kit for new work.
+Use this index for final artwork. Each essay explains its plate in an **About the cover** section near the end.
 
 | Work                                                                                                                               | Cover                                                                                                                                   | Plate                                                                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
