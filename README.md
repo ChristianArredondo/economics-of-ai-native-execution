@@ -2,8 +2,6 @@
 
 **As AI makes it easier to build, how do we get better at creating value?**
 
-By [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/)
-
 A collection of ten essays exploring how artificial intelligence changes the economics of software production, the organization of work, and the distribution of economic value.
 
 The essays develop a practical framework for engineers, leaders, and organizations to rethink the way they work, decide what to build, allocate resources, and measure whether their efforts create value.
@@ -89,5 +87,5 @@ A reporting channel will be added before public release.
 
 ## Author and license
 
-Written by Christian Arredondo. License terms for the prose, artwork, data, and code have
+Written by [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/). License terms for the prose, artwork, data, and code have
 not been chosen yet; until they are, all rights are reserved.
