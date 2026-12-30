@@ -22,7 +22,7 @@ _The Economics of AI-Native Execution · Playbook_
 
 _Illustration, replace with your own numbers:_ filing and triage take about 30 minutes of people time, and re-learning the context later takes another 30. That's close to the hour the fix itself takes, before counting the months users spend running into the bug.
 
-Count each benefit once, and label it honestly:
+Describe the benefits in the terms your team already uses to make decisions. For example, if you track top-line, mid-line and ground-level metrics, say which one each benefit moves: more revenue, more successful customer pilots, better usability. Whatever the terms, count each benefit once and label how sure you are:
 
 - **Hours freed:** triage and coordination time no longer spent.
 - **Problems avoided:** fewer users hitting the bug, for less time. This is an estimate.
