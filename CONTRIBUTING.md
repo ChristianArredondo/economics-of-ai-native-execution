@@ -7,9 +7,9 @@ wrong, unclear or untested. A rough note is welcome; it doesn't need to be polis
 
 | I want to… | Click |
 |---|---|
-| Share a case where the framework didn't hold | [**Share a counterexample**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=counterexample.yml) |
-| Point out a typo, wrong number, misquote or broken link | [**Report an error**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=correction.yml) |
-| Suggest research or data that supports or challenges a claim | [**Suggest evidence**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=evidence.yml) |
+| Share a case where the framework didn't hold | [**Share a counterexample**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=1-counterexample.yml) |
+| Point out a typo, wrong number, misquote or broken link | [**Report an error**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=2-correction.yml) |
+| Suggest research or data that supports or challenges a claim | [**Suggest evidence**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=3-evidence.yml) |
 | Discuss, question or offer another interpretation | [**Start a conversation**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions) |
 
 Each form has one or two required boxes. Everything else is optional.
@@ -57,11 +57,11 @@ Assistants are welcome to help you write a submission. Copy this prompt:
 has an `id` that can be pre-filled in the link, so the person only reviews and clicks Submit:
 
 ```
-https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=counterexample.yml&title=Counterexample%3A+Refactor+payback+took+3x+longer&finding=...&claim=...&numbers=...
+https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=1-counterexample.yml&title=Counterexample%3A+Refactor+payback+took+3x+longer&finding=...&claim=...&numbers=...
 ```
 
-Field ids: `counterexample.yml` uses `finding`, `essay`, `claim`, `numbers`, `explanation`;
-`correction.yml` uses `finding`, `essay`, `location`; `evidence.yml` uses `source`, `finding`,
+Field ids: `1-counterexample.yml` uses `finding`, `essay`, `claim`, `numbers`, `explanation`;
+`2-correction.yml` uses `finding`, `essay`, `location`; `3-evidence.yml` uses `source`, `finding`,
 `essay`, `details`. URL-encode values. `essay` must match one of the form's options exactly.
 
 With the person's approval and a signed-in GitHub CLI, an agent can also submit directly. Keep the

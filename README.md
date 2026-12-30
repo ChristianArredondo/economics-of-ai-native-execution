@@ -85,9 +85,9 @@ Machine-readable metadata is in [`CITATION.cff`](CITATION.cff).
 
 The framework is unfinished, and the most useful contribution is showing where it's wrong, unclear or untested.
 
-- [**Share a counterexample**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=counterexample.yml): a case where the framework didn't hold
-- [**Report an error**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=correction.yml): typos, numbers, quotes or links
-- [**Suggest evidence**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=evidence.yml): research that supports or challenges a claim
+- [**Share a counterexample**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=1-counterexample.yml): a case where the framework didn't hold
+- [**Report an error**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=2-correction.yml): typos, numbers, quotes or links
+- [**Suggest evidence**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=3-evidence.yml): research that supports or challenges a claim
 - [**Start a conversation**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions): questions and other interpretations
 
 No GitHub account? Comment on [Substack](https://christianarredondo.substack.com) or reply to any newsletter email.

@@ -1,4 +1,4 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: Start a conversation
     url: https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions
