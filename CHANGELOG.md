@@ -3,7 +3,7 @@
 Changes to the essays and the framework that matter to readers. Original Substack publication
 dates are unchanged.
 
-## Unreleased
+## 1.1 — 2026-12-30
 
 - **Series renamed** from _The Economics of Execution_ to _The Economics of AI-Native Execution_.
   Essay titles and original publication dates are unchanged.
@@ -23,7 +23,7 @@ dates are unchanged.
   [CC BY 4.0](LICENSE); the scripts are under [MIT](LICENSE-CODE).
 - **New [glossary](GLOSSARY.md)** of key terms, quoted from the essays and linked to their sources.
 
-## December 2026 edition
+## 1.0 — December 2026 edition
 
 - The ten essays and Appendix A as published on Substack, with tables and equations restored
   as text.
