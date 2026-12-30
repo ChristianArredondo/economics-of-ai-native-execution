@@ -55,7 +55,7 @@ outcome:
     decision: human_approval
   recommendation: null
   evidence_sources: []
-  method_version: "Economics of Execution / Outcome review 0.1"
+  method_version: "Economics of AI-Native Execution / Outcome review 0.1"
 ```
 
 ## Two fictional examples for comparison
