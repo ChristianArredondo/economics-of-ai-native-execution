@@ -3,6 +3,11 @@
 Changes to the essays and the framework that matter to readers. Original Substack publication
 dates are unchanged.
 
+## Unreleased
+
+- **New [open questions](OPEN_QUESTIONS.md)** list: the debates the framework is meant to inform,
+  starting with whether Scrum is dead and how the engineering manager role changes.
+
 ## 1.1 — 2026-12-30
 
 - **Series renamed** from _The Economics of Execution_ to _The Economics of AI-Native Execution_.

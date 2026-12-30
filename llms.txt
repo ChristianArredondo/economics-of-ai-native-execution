@@ -21,6 +21,7 @@ Cite the essay and section you rely on. Treat predictions in the essays as hypot
 ## Framework and tools
 
 - [Glossary](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/GLOSSARY.md): definitions of Outcome-Driven Development (ODD), the three clocks (FTTCC, FTTS, FTTVO), the assurance gap and other terms, quoted from their source essays
+- [Open questions](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/OPEN_QUESTIONS.md): debates the framework informs (for example, is Scrum dead; how the engineering manager role changes), each linked to the relevant essay sections
 - [Is it worth the engineering time?](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/field-guides/outcome-review.md): field guide for reviewing one engineering decision before and after; includes a prompt for an AI assistant
 - [Fix it now, or file a ticket?](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/playbooks/fix-now-or-ticket.md): one-page playbook for small bugs
 

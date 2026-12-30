@@ -10,6 +10,7 @@ wrong, unclear or untested. A rough note is welcome; it doesn't need to be polis
 | Share a case where the framework didn't hold | [**Share a counterexample**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=1-counterexample.yml) |
 | Point out a typo, wrong number, misquote or broken link | [**Report an error**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=2-correction.yml) |
 | Suggest research or data that supports or challenges a claim | [**Suggest evidence**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/issues/new?template=3-evidence.yml) |
+| Propose a question for the [open questions](OPEN_QUESTIONS.md) list | [**Start a conversation**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions) |
 | Discuss, question or offer another interpretation | [**Start a conversation**](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions) |
 
 Each form has one or two required boxes. Everything else is optional.

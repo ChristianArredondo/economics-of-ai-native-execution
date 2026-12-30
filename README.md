@@ -56,6 +56,7 @@ Short, practical guides for decisions teams face again and again. Each fits on o
 
 ## Also here
 
+- [Open questions](OPEN_QUESTIONS.md): the debates the framework is meant to inform, such as whether Scrum still makes sense and how the engineering manager role changes.
 - [Glossary](GLOSSARY.md): key terms such as Outcome-Driven Development, the three clocks (FTTCC, FTTS, FTTVO) and the assurance gap, quoted from their source essays.
 - [`catalog.json`](catalog.json): titles, paths, figures, and covers for every work.
 
@@ -66,6 +67,7 @@ essays/            one Markdown file per work; figures in essays/images/essay-NN
                    cover plates in essays/images/covers/
 field-guides/      practical guides drawn from the essays
 playbooks/         one-page guides for recurring decisions
+OPEN_QUESTIONS.md  debates the framework informs, linked to the relevant essays
 GLOSSARY.md        key terms, quoted from and linked to their source sections
 AGENTS.md          notes for AI agents reading, citing or maintaining this repo
 llms.txt           plain-text map of the repo for AI assistants and crawlers

@@ -1,0 +1,41 @@
+# Open questions
+
+The debates this framework is meant to inform. Each entry poses a question, says why it matters
+now and points to the essay sections that bear on it. Entries don't give answers; the discussion
+happens in [GitHub Discussions](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions).
+
+**Status:** _Open_ means the essays don't address it yet. _Partly addressed_ means they inform it
+but don't settle it. _Addressed_ links to the essay or playbook that does.
+
+Have a question that belongs here? [Start a discussion](https://github.com/ChristianArredondo/economics-of-ai-native-execution/discussions).
+For questions about evidence (does something actually happen, and how often?), see
+[Appendix A, §5](essays/appendix-a-evidence-from-industry.md#5-unresolved-questions-and-future-research).
+
+---
+
+### Is Scrum dead?
+
+Sprints, story points and backlog refinement were designed to ration scarce engineering time.
+When implementation gets cheap, does the ceremony cost more than it saves, and what should replace
+it?
+
+- **Where the essays touch it:** practices built around scarcity
+  ([Essay I, §1](essays/01-outcome-driven-development.md#1-software-engineering-was-designed-around-scarcity)),
+  sprint planning as a hypothesis to test
+  ([Essay I, §13](essays/01-outcome-driven-development.md#13-outcome-driven-development-is-recursive)),
+  and planning as a way to allocate scarce production capacity
+  ([Essay II, §1](essays/02-the-falling-marginal-cost-of-software.md#1-the-two-marginal-costs-of-software)).
+- **Status:** Partly addressed
+
+### How does the engineering manager role change in an AI-native world?
+
+If implementation is no longer the scarce resource, what is an engineering manager for: assigning
+and tracking work, or designing the system that turns execution into outcomes?
+
+- **Where the essays touch it:** the changing role of management as individual ownership expands
+  ([Essay V, §10](essays/05-the-rise-of-the-mini-founder.md#10-the-changing-role-of-management)),
+  the shift from distributing tasks to removing systemic constraints
+  ([Essay IX, §8](essays/09-from-ai-assisted-to-ai-native.md#8-the-changing-function-of-organizational-coordination)),
+  and a prediction about management's economic role
+  ([Essay IX, §10](essays/09-from-ai-assisted-to-ai-native.md#10-predictions-for-the-next-five-years)).
+- **Status:** Partly addressed
