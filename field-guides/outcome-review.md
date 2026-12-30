@@ -1,6 +1,6 @@
 # Outcome review
 
-*The Economics of AI-Native Execution · Christian Arredondo · Field guide 01 · Pilot edition 0.2*
+*The Economics of AI-Native Execution · Christian Arredondo · Field guide 01 · Pilot edition 0.3*
 
 Use this with a team before committing engineering time and again when results are available. A feature request supplies a hypothesis. The decision concerns the change the team wants to see and the cost of getting there.
 
@@ -89,16 +89,25 @@ Three clocks, all starting when the work is prioritized ([Essay VI, §4](../essa
 
 ## Return a one-page memo
 
-Use the headings below. Keep the narrative under 350 words.
+Write for the people in the planning meeting:
+
+- **Keep it to one page.** At most 350 words plus one short table, not counting the optional decision record. Cut anything the meeting doesn't need to decide.
+- **Use plain language.** Explain any term the first time it appears, for example "time until we know whether it worked" rather than an abbreviation. Don't cite essays or this guide in the body.
+- **Attribute once.** End with the single source line shown below.
+
+Use these headings:
 
 - **Recommendation** — Before investing, pick one of proceed, pilot, investigate, defer or decline. After results, pick expand, revise, stop or hold. Give the main reason and name the human decision owner.
 - **Evidence** — Cite each supplied source by title or date. Separate observations, estimates and unknowns.
 - **Options** — Compare expected effect, total cost, main risk and reversibility in one short table.
 - **Calculation** — Show the arithmetic with units and its assumptions, or say why none is possible yet.
 - **Next review** — Give the test, failure conditions, review date and the one finding most likely to reverse the recommendation.
-- **Decision record** — Fill the compact YAML record below. Use `null` for missing values. Use a stable identifier when revisiting the same decision.
 
-End with a short source line, for example: *Method: Outcome review 0.2, The Economics of AI-Native Execution (Christian Arredondo), Essay IV §5.*
+End with one short source line, for example: *Method: Outcome review 0.3, The Economics of AI-Native Execution (Christian Arredondo).*
+
+### Optional decision record
+
+Add this only if the team asks for it or plans to reopen the decision. Put it after the memo as an appendix. Use `null` for missing values and a stable identifier when revisiting the same decision.
 
 ```yaml
 outcome:
@@ -124,7 +133,7 @@ outcome:
     decision: human_approval
   recommendation: null
   evidence_sources: []
-  method_version: "Economics of AI-Native Execution / Outcome review 0.2"
+  method_version: "Economics of AI-Native Execution / Outcome review 0.3"
 ```
 
 ## Fictional examples for comparison
