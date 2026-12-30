@@ -4,7 +4,7 @@
 
 A collection of ten essays exploring how artificial intelligence changes the economics of software production, the organization of work, and the distribution of economic value.
 
-The essays develop a practical framework for engineers, leaders, and organizations to rethink the way they work, decide what to build, allocate resources, and measure whether their efforts create value.
+The essays work toward a practical framework for engineers, leaders, and organizations to rethink the way they work, decide what to build, allocate resources, and measure whether their efforts create value.
 
 This is an ongoing research project and an open invitation to dialogue. The framework will evolve as new evidence emerges. Critiques, counterexamples, empirical findings, and alternative interpretations are welcome.
 
