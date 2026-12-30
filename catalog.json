@@ -4,6 +4,8 @@
     {
       "id": "01",
       "title": "Outcome-Driven Development: What Facebook Knew Before AI",
+      "principle": "Direction",
+      "question": "What should we build?",
       "path": "essays/01-outcome-driven-development.md",
       "published_url": "https://christianarredondo.substack.com/p/outcome-driven-development-what-facebook",
       "archive_url": "https://christianarredondo.build/writing/outcome-driven-development-what-facebook",
@@ -27,6 +29,8 @@
     {
       "id": "02",
       "title": "The Falling Marginal Cost of Software",
+      "principle": "Abundance",
+      "question": "What becomes economically possible?",
       "path": "essays/02-the-falling-marginal-cost-of-software.md",
       "published_url": "https://christianarredondo.substack.com/p/the-falling-marginal-cost-of-software",
       "archive_url": "https://christianarredondo.build/writing/the-falling-marginal-cost-of-software",
@@ -48,6 +52,8 @@
     {
       "id": "03",
       "title": "The Code Supply Chain",
+      "principle": "Coordination",
+      "question": "How should production be organized?",
       "path": "essays/03-the-code-supply-chain.md",
       "published_url": "https://christianarredondo.substack.com/p/the-code-supply-chain",
       "archive_url": "https://christianarredondo.build/writing/the-code-supply-chain",
@@ -72,6 +78,8 @@
     {
       "id": "04",
       "title": "The Economics of Engineering Quality",
+      "principle": "Assurance",
+      "question": "How do we sustain trustworthy production?",
       "path": "essays/04-the-economics-of-engineering-quality.md",
       "published_url": "https://christianarredondo.substack.com/p/the-economics-of-engineering-quality",
       "archive_url": "https://christianarredondo.build/writing/the-economics-of-engineering-quality",
@@ -96,6 +104,8 @@
     {
       "id": "05",
       "title": "The Rise of the Mini-Founder",
+      "principle": "Ownership",
+      "question": "Who owns the economic outcome?",
       "path": "essays/05-the-rise-of-the-mini-founder.md",
       "published_url": "https://christianarredondo.substack.com/p/the-engineer-as-a-mini-founder",
       "archive_url": "https://christianarredondo.build/writing/the-engineer-as-a-mini-founder",
@@ -117,6 +127,8 @@
     {
       "id": "06",
       "title": "Measuring Engineering in the AI Era",
+      "principle": "Measurement",
+      "question": "How do we know whether we created value?",
       "path": "essays/06-measuring-engineering-in-the-ai-era.md",
       "published_url": "https://christianarredondo.substack.com/p/measuring-engineering-in-the-ai-era",
       "archive_url": "https://christianarredondo.build/writing/measuring-engineering-in-the-ai-era",
@@ -139,6 +151,8 @@
     {
       "id": "07",
       "title": "The Power Law of Human Talent",
+      "principle": "Amplification",
+      "question": "How is contribution distributed?",
       "path": "essays/07-the-power-law-of-human-talent.md",
       "published_url": "https://christianarredondo.substack.com/p/the-power-law-of-human-talent",
       "archive_url": "https://christianarredondo.build/writing/the-power-law-of-human-talent",
@@ -158,6 +172,8 @@
     {
       "id": "08",
       "title": "Why Engineers Will Negotiate Like Professional Athletes",
+      "principle": "Value capture",
+      "question": "Who captures the value created?",
       "path": "essays/08-why-engineers-will-negotiate-like-professional-athletes.md",
       "published_url": "https://christianarredondo.substack.com/p/why-engineers-will-negotiate-like",
       "archive_url": "https://christianarredondo.build/writing/why-engineers-will-negotiate-like",
@@ -177,6 +193,8 @@
     {
       "id": "09",
       "title": "From AI-Assisted to AI-Native",
+      "principle": "Transformation",
+      "question": "How should we change the way we work?",
       "path": "essays/09-from-ai-assisted-to-ai-native.md",
       "published_url": "https://christianarredondo.substack.com/p/from-ai-assisted-to-ai-native",
       "archive_url": "https://christianarredondo.build/writing/from-ai-assisted-to-ai-native",
@@ -196,6 +214,8 @@
     {
       "id": "10",
       "title": "The AI-Native Enterprise",
+      "principle": "Allocation",
+      "question": "How should the organization direct its resources?",
       "path": "essays/10-the-ai-native-enterprise.md",
       "published_url": "https://christianarredondo.substack.com/p/the-ai-native-enterprise",
       "archive_url": "https://christianarredondo.build/writing/the-ai-native-enterprise",
@@ -215,6 +235,8 @@
     {
       "id": "A",
       "title": "Appendix A — Evidence from Industry",
+      "principle": "Evidence",
+      "question": "How do we know whether the framework holds?",
       "path": "essays/appendix-a-evidence-from-industry.md",
       "published_url": "https://christianarredondo.substack.com/p/appendix-a-evidence-from-industry",
       "archive_url": "https://christianarredondo.build/writing/appendix-a-evidence-from-industry",

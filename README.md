@@ -16,32 +16,34 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 
 ### Part I — The Economics of Software Production
 
-|     | Essay | Subtitle |
-| --- | --- | --- |
-| I | [Outcome-Driven Development: What Facebook Knew Before AI](essays/01-outcome-driven-development.md) | Why the development philosophy of the world’s most productive engineering organizations is becoming a necessity for everyone. |
-| II | [The Falling Marginal Cost of Software](essays/02-the-falling-marginal-cost-of-software.md) | When Code Stops Being Scarce |
-| III | [The Code Supply Chain](essays/03-the-code-supply-chain.md) | Engineering in an Age of Abundant Code |
-| IV | [The Economics of Engineering Quality](essays/04-the-economics-of-engineering-quality.md) | Balancing Production and Assurance in the AI Era |
+|     | Essay | Principle | Central question |
+| --- | --- | --- | --- |
+| I | [Outcome-Driven Development: What Facebook Knew Before AI](essays/01-outcome-driven-development.md) | Direction | What should we build? |
+| II | [The Falling Marginal Cost of Software](essays/02-the-falling-marginal-cost-of-software.md) | Abundance | What becomes economically possible? |
+| III | [The Code Supply Chain](essays/03-the-code-supply-chain.md) | Coordination | How should production be organized? |
+| IV | [The Economics of Engineering Quality](essays/04-the-economics-of-engineering-quality.md) | Assurance | How do we sustain trustworthy production? |
 
 ### Part II — The Economics of Human Contribution
 
-|     | Essay | Subtitle |
-| --- | --- | --- |
-| V | [The Rise of the Mini-Founder](essays/05-the-rise-of-the-mini-founder.md) | The Convergence of Engineering, Product, and Business |
-| VI | [Measuring Engineering in the AI Era](essays/06-measuring-engineering-in-the-ai-era.md) | From Engineering Activity to Economic Contribution |
-| VII | [The Power Law of Human Talent](essays/07-the-power-law-of-human-talent.md) | Will AI Turn 10x Engineers Into 100x Engineers? |
-| VIII | [Why Engineers Will Negotiate Like Professional Athletes](essays/08-why-engineers-will-negotiate-like-professional-athletes.md) | Bargaining Power and the Economics of Employment in the AI Era |
+|     | Essay | Principle | Central question |
+| --- | --- | --- | --- |
+| V | [The Rise of the Mini-Founder](essays/05-the-rise-of-the-mini-founder.md) | Ownership | Who owns the economic outcome? |
+| VI | [Measuring Engineering in the AI Era](essays/06-measuring-engineering-in-the-ai-era.md) | Measurement | How do we know whether we created value? |
+| VII | [The Power Law of Human Talent](essays/07-the-power-law-of-human-talent.md) | Amplification | How is contribution distributed? |
+| VIII | [Why Engineers Will Negotiate Like Professional Athletes](essays/08-why-engineers-will-negotiate-like-professional-athletes.md) | Value capture | Who captures the value created? |
 
 ### Part III — The AI-Native Enterprise
 
-|     | Essay | Subtitle |
-| --- | --- | --- |
-| IX | [From AI-Assisted to AI-Native](essays/09-from-ai-assisted-to-ai-native.md) | The Organizational Architecture of Abundant Execution |
-| X | [The AI-Native Enterprise](essays/10-the-ai-native-enterprise.md) | The Allocation of Intelligence, Execution, and Economic Value |
+|     | Essay | Principle | Central question |
+| --- | --- | --- | --- |
+| IX | [From AI-Assisted to AI-Native](essays/09-from-ai-assisted-to-ai-native.md) | Transformation | How should we change the way we work? |
+| X | [The AI-Native Enterprise](essays/10-the-ai-native-enterprise.md) | Allocation | How should the organization direct its resources? |
 
 ### Research
 
-- [Appendix A — Evidence from Industry](essays/appendix-a-evidence-from-industry.md): which claims are supported, limited, or unresolved.
+|     | Essay | Principle | Central question |
+| --- | --- | --- | --- |
+| A | [Appendix A — Evidence from Industry](essays/appendix-a-evidence-from-industry.md) | Evidence | How do we know whether the framework holds? |
 
 ## Make a decision
 
