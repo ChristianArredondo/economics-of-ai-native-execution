@@ -1,0 +1,23 @@
+{
+  "title": "The Economics of AI-Native Execution",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>A collection of ten essays and a research appendix exploring how artificial intelligence changes the economics of software production, the organization of work, and the distribution of economic value. The essays work toward a practical framework for deciding what to build, allocating resources, and measuring whether engineering effort creates value. The repository also includes a glossary of key terms, a decision field guide and playbooks.</p>",
+  "creators": [
+    {
+      "name": "Arredondo, Christian",
+      "orcid": "0009-0002-4002-523X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "AI-native engineering",
+    "software economics",
+    "engineering leadership",
+    "software quality",
+    "engineering measurement",
+    "developer productivity"
+  ]
+}

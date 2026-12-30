@@ -68,6 +68,7 @@ field-guides/      practical guides drawn from the essays
 playbooks/         one-page guides for recurring decisions
 GLOSSARY.md        key terms, quoted from and linked to their source sections
 AGENTS.md          notes for AI agents reading, citing or maintaining this repo
+llms.txt           plain-text map of the repo for AI assistants and crawlers
 catalog.json       machine-readable index of the works
 edition.json       series title for this edition and the baseline it derives from
 import-sha256.json checksums of the baseline import (provenance; never refreshed)

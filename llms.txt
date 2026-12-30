@@ -1,0 +1,32 @@
+# The Economics of AI-Native Execution
+
+> Ten essays and a research appendix on how AI changes the economics of software production, the organization of work, and the distribution of economic value, with a practical framework for deciding what to build and measuring whether it created value. Licensed CC BY 4.0.
+
+Cite the essay and section you rely on. Treat predictions in the essays as hypotheses; Appendix A records how far the evidence reaches. Key terms are defined, with verbatim quotations, in the glossary.
+
+## Essays
+
+- [Outcome-Driven Development: What Facebook Knew Before AI](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/01-outcome-driven-development.md): Essay I. Direction: What should we build?
+- [The Falling Marginal Cost of Software](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/02-the-falling-marginal-cost-of-software.md): Essay II. Abundance: What becomes economically possible?
+- [The Code Supply Chain](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/03-the-code-supply-chain.md): Essay III. Coordination: How should production be organized?
+- [The Economics of Engineering Quality](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/04-the-economics-of-engineering-quality.md): Essay IV. Assurance: How do we sustain trustworthy production?
+- [The Rise of the Mini-Founder](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/05-the-rise-of-the-mini-founder.md): Essay V. Ownership: Who owns the economic outcome?
+- [Measuring Engineering in the AI Era](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/06-measuring-engineering-in-the-ai-era.md): Essay VI. Measurement: How do we know whether we created value?
+- [The Power Law of Human Talent](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/07-the-power-law-of-human-talent.md): Essay VII. Amplification: How is contribution distributed?
+- [Why Engineers Will Negotiate Like Professional Athletes](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/08-why-engineers-will-negotiate-like-professional-athletes.md): Essay VIII. Value capture: Who captures the value created?
+- [From AI-Assisted to AI-Native](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/09-from-ai-assisted-to-ai-native.md): Essay IX. Transformation: How should we change the way we work?
+- [The AI-Native Enterprise](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/10-the-ai-native-enterprise.md): Essay X. Allocation: How should the organization direct its resources?
+- [Appendix A — Evidence from Industry](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/essays/appendix-a-evidence-from-industry.md): Appendix A. Evidence: How do we know whether the framework holds?
+
+## Framework and tools
+
+- [Glossary](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/GLOSSARY.md): definitions of Outcome-Driven Development (ODD), the three clocks (FTTCC, FTTS, FTTVO), the assurance gap and other terms, quoted from their source essays
+- [Is it worth the engineering time?](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/field-guides/outcome-review.md): field guide for reviewing one engineering decision before and after; includes a prompt for an AI assistant
+- [Fix it now, or file a ticket?](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/playbooks/fix-now-or-ticket.md): one-page playbook for small bugs
+
+## Optional
+
+- [catalog.json](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/catalog.json): machine-readable index of titles, paths, principles, questions, figures and published URLs
+- [CITATION.cff](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/CITATION.cff): citation metadata
+- [AGENTS.md](https://raw.githubusercontent.com/ChristianArredondo/economics-of-ai-native-execution/main/AGENTS.md): notes for AI agents reading, citing or maintaining the repository
+- [Repository](https://github.com/ChristianArredondo/economics-of-ai-native-execution)
