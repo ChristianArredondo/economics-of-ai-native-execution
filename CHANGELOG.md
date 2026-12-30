@@ -19,6 +19,8 @@ dates are unchanged.
 - **Field guide renamed** from _Outcome review_ to _[Is it worth the engineering time?](field-guides/outcome-review.md)_. Its "Counting benefits" section now asks for benefits in the team's own decision terms, such as top-line, mid-line and ground-level metrics.
 - **Cover plates explained.** Each essay and Appendix A now explains its cover plate in an
   **About the cover** section near the end.
+- **Licensed for reuse.** The essays, guides, glossary, data and cover plates are now under
+  [CC BY 4.0](LICENSE); the scripts are under [MIT](LICENSE-CODE).
 - **New [glossary](GLOSSARY.md)** of key terms, quoted from the essays and linked to their sources.
 
 ## December 2026 edition

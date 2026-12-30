@@ -73,6 +73,8 @@ catalog.json       machine-readable index of the works
 edition.json       series title for this edition and the baseline it derives from
 import-sha256.json checksums of the baseline import (provenance; never refreshed)
 tools/             maintenance scripts
+LICENSE            CC BY 4.0: essays, guides, data and cover plates
+LICENSE-CODE       MIT: scripts and workflows
 ```
 
 Check the current edition (Python 3.10+, no dependencies):
@@ -106,5 +108,10 @@ More in [CONTRIBUTING.md](CONTRIBUTING.md); problems already being fixed are in 
 
 ## Author and license
 
-Written by [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/). License terms for the prose, artwork, data, and code have
-not been chosen yet; until they are, all rights are reserved.
+Written by [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/).
+
+The essays, glossary, field guides, playbooks, catalog data and cover plates are licensed under
+[CC BY 4.0](LICENSE): you may share and adapt them, including commercially, as long as you credit
+*The Economics of AI-Native Execution* and link to the source. The code in `tools/` and
+`.github/workflows/` is under the [MIT License](LICENSE-CODE). Material quoted or cited from other
+sources remains under its owners' terms.

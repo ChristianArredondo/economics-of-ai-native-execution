@@ -40,7 +40,9 @@ reason. Accepted changes go into the essays and the [changelog](CHANGELOG.md), w
 want it. There's no guaranteed response time.
 
 Please use issues and discussions rather than pull requests for changes to the essays. The prose is
-authored work, and license terms for contributions haven't been set yet.
+authored work, so the author makes the edits. By submitting, you agree that your contribution may
+be used under this repository's licenses: [CC BY 4.0](LICENSE) for text and data, and
+[MIT](LICENSE-CODE) for code.
 
 ## Using an AI assistant
 
