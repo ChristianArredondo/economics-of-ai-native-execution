@@ -1,10 +1,10 @@
 # Appendix A — Evidence from Industry
 
-### An empirical examination of the changing economics of software production
+*An empirical examination of the changing economics of software production*
 
 ![A comparison microscope brings two specimens into view, one marked with a red dot.](../brand/covers/plate-a.webp)
 
-*The Economics of AI-Native Execution · Research Appendix · December 2026 edition*
+**The Economics of AI-Native Execution · Research Appendix · December 2026 edition**
 
 ---
 
@@ -219,6 +219,18 @@ For now, the available accounts tell us a great deal about how several organizat
 **When an organization acquires the capacity to do more, how does it decide what deserves to be done?**
 
 If your team has examined one of these questions, I welcome accounts of what you measured, what you expected, and what surprised you. A public source or an example you have permission to share is especially useful.
+
+---
+
+## About the cover
+
+**Appendix A — The Examination of Evidence.** Comparison microscope.
+
+Two observation stations enable the systematic examination and comparison of evidence.
+
+The apparatus represents the empirical discipline underlying the framework. Its propositions remain open to investigation, comparison, falsification, and revision as new evidence emerges.
+
+**Red accent:** the observation under examination, representing a specific empirical claim.
 
 ---
 

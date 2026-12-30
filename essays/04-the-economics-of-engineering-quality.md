@@ -1,12 +1,12 @@
 # The Economics of Engineering Quality
 
-### Balancing Production and Assurance in the AI Era
-
----
+*Balancing Production and Assurance in the AI Era*
 
 ![A level beam balances machined components against a single calibrated weight.](../brand/covers/plate-04.webp)
 
-*The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay IV)*
+**The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay IV)**
+
+---
 
 During the twentieth century, industrial manufacturers confronted a problem that would fundamentally change their understanding of production.
 
@@ -1100,6 +1100,18 @@ This essay introduces the complementary principle that determines how far that a
 - Jez Humble and David Farley, *Continuous Delivery* (2010).
 - Betsy Beyer, Chris Jones, Jennifer Petoff, and Niall Richard Murphy, *Site Reliability Engineering* (2016).
 - Nicole Forsgren, Jez Humble, and Gene Kim, *Accelerate* (2018).
+
+---
+
+### About the cover
+
+**Plate IV — The Equilibrium of Production.** Precision beam balance.
+
+A collection of manufactured components balances against a calibrated reference weight.
+
+The apparatus illustrates the economic relationship between production capacity and assurance capacity. Sustainable increases in production depend on the organization's ability to verify and support that production.
+
+**Red accent:** the equilibrium between production and assurance.
 
 ---
 

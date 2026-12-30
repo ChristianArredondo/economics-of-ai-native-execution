@@ -7,6 +7,7 @@
     "field-guides/"
   ],
   "revised_since_import": [
+    "brand/README.md",
     "essays/01-outcome-driven-development.md",
     "essays/02-the-falling-marginal-cost-of-software.md",
     "essays/03-the-code-supply-chain.md",

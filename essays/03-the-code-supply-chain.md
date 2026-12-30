@@ -1,12 +1,12 @@
 # The Code Supply Chain
 
-### Engineering in an Age of Abundant Code
-
----
+_Engineering in an Age of Abundant Code_
 
 ![A red probe inspects one of the components moving along a mechanical assembly line.](../brand/covers/plate-03.webp)
 
-*The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay III)*
+**The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay III)**
+
+---
 
 In April 1956, the Ideal X, a converted oil tanker, departed Newark, New Jersey, carrying 58 shipping containers bound for Houston, Texas.
 
@@ -26,7 +26,7 @@ It was an interface between different stages of a production and distribution sy
 
 ![Standardized containers replace individually handled cargo.](images/essay-03/figure-01.webp)
 
-*Figure 1 — From breakbulk to containerization*
+_Figure 1 — From breakbulk to containerization_
 
 Its widespread adoption required changes in infrastructure, organizational practices, transportation networks, and international standards.
 
@@ -106,23 +106,23 @@ Together, these activities form what I call the code supply chain.
 
 ![Nine stages connect intake to feedback through a risk gate.](images/essay-03/figure-02.webp)
 
-*Figure 2 — The code supply chain*
+_Figure 2 — The code supply chain_
 
 The concept extends beyond the conventional software supply chain, which is frequently discussed in the context of dependencies, build integrity, artifact provenance, and security.
 
 Those concerns remain essential. But the definition used here encompasses the entire production system, beginning with economic intent and ending with evidence of economic impact.
 
-| Stage | Primary responsibility | Output |
-|---|---|---|
-| Intake | Identify and prioritize an opportunity | Work order |
-| Specification | Establish requirements and constraints | Executable specification |
-| Production | Generate an implementation | Proposed change |
-| Verification | Establish correctness and safety | Evidence |
-| Risk assessment | Determine the required level of oversight | Authorization or escalation |
-| Integration | Incorporate the change into the system | Integrated artifact |
-| Distribution | Deliver the change to its intended audience | Live software |
-| Observation | Measure behavior and consequences | Operational and outcome evidence |
-| Feedback | Evaluate results and inform future investments | Subsequent decision |
+| Stage           | Primary responsibility                         | Output                           |
+| --------------- | ---------------------------------------------- | -------------------------------- |
+| Intake          | Identify and prioritize an opportunity         | Work order                       |
+| Specification   | Establish requirements and constraints         | Executable specification         |
+| Production      | Generate an implementation                     | Proposed change                  |
+| Verification    | Establish correctness and safety               | Evidence                         |
+| Risk assessment | Determine the required level of oversight      | Authorization or escalation      |
+| Integration     | Incorporate the change into the system         | Integrated artifact              |
+| Distribution    | Deliver the change to its intended audience    | Live software                    |
+| Observation     | Measure behavior and consequences              | Operational and outcome evidence |
+| Feedback        | Evaluate results and inform future investments | Subsequent decision              |
 
 This model changes the way we think about engineering productivity.
 
@@ -146,14 +146,14 @@ Consider a simplified software production system.
 
 Assume that its stages have the following sustainable processing capacities, measured in comparable units of work per week.
 
-| Stage | Conventional capacity | AI-enabled capacity |
-|---|---:|---:|
-| Specification | 15 | 20 |
-| Implementation | 10 | 100 |
-| Verification | 20 | 25 |
-| Integration and review | 15 | 15 |
-| Deployment | 25 | 25 |
-| Initial outcome evaluation | 12 | 12 |
+| Stage                      | Conventional capacity | AI-enabled capacity |
+| -------------------------- | --------------------: | ------------------: |
+| Specification              |                    15 |                  20 |
+| Implementation             |                    10 |                 100 |
+| Verification               |                    20 |                  25 |
+| Integration and review     |                    15 |                  15 |
+| Deployment                 |                    25 |                  25 |
+| Initial outcome evaluation |                    12 |                  12 |
 
 Under a simplified sequential-flow model, the conventional system can process at most 10 units of work per week.
 
@@ -165,7 +165,7 @@ A 900% increase in implementation capacity produces only a 20% increase in end-t
 
 ![Weekly throughput rises from 10 to 12 as outcome evaluation becomes the bottleneck.](images/essay-03/figure-03.webp)
 
-*Figure 3 — The migration of the bottleneck.*
+_Figure 3 — The migration of the bottleneck._
 
 These numbers are hypothetical. Real engineering systems contain parallel workstreams, variable project sizes, dependencies, feedback loops, and probabilistic failures.
 
@@ -228,11 +228,11 @@ If it maintains an average of 20 work items in progress, its average lead time i
 If work in progress increases to 50 items while throughput remains unchanged, average lead time increases to five weeks.
 
 | Work in progress | Weekly throughput | Average lead time |
-|---:|---:|---:|
-| 10 | 10 | 1 week |
-| 20 | 10 | 2 weeks |
-| 50 | 10 | 5 weeks |
-| 100 | 10 | 10 weeks |
+| ---------------: | ----------------: | ----------------: |
+|               10 |                10 |            1 week |
+|               20 |                10 |           2 weeks |
+|               50 |                10 |           5 weeks |
+|              100 |                10 |          10 weeks |
 
 AI makes this relationship particularly relevant.
 
@@ -258,7 +258,7 @@ During a sustained period in which arrivals exceed completions, the queue will c
 
 ![Fifty items in progress at ten completions a week imply five weeks of lead time.](images/essay-03/figure-04.webp)
 
-*Figure 4 — The economics of work in progress.*
+_Figure 4 — The economics of work in progress._
 
 This is one of the central dangers of AI-enabled engineering.
 
@@ -378,7 +378,7 @@ One outcome may generate multiple work orders. A work order may be completed suc
 
 ![Two work orders test one hypothesis against a shared outcome.](images/essay-03/figure-05.webp)
 
-*Figure 5 — From economic intent to execution.*
+_Figure 5 — From economic intent to execution._
 
 The amount of specification should remain proportional to the complexity and risk of the work.
 
@@ -402,14 +402,14 @@ Offense encompasses the mechanisms that accelerate the production and delivery o
 
 Defense encompasses the mechanisms that establish its correctness, safety, reliability, and suitability for deployment.
 
-| Offense | Defense |
-|---|---|
-| Autonomous code generation | Automated verification |
-| Parallel implementation | Work-in-progress limits |
-| Rapid integration | Dependency and compatibility checks |
-| Automated deployment | Risk-based release controls |
-| Frequent experimentation | Experiment guardrails |
-| Increased production capacity | Increased assurance capacity |
+| Offense                       | Defense                             |
+| ----------------------------- | ----------------------------------- |
+| Autonomous code generation    | Automated verification              |
+| Parallel implementation       | Work-in-progress limits             |
+| Rapid integration             | Dependency and compatibility checks |
+| Automated deployment          | Risk-based release controls         |
+| Frequent experimentation      | Experiment guardrails               |
+| Increased production capacity | Increased assurance capacity        |
 
 Historically, the same human engineers performed substantial portions of both functions.
 
@@ -433,7 +433,7 @@ Neither represents a sustainable productivity improvement.
 
 ![Production capacity grows faster than assurance capacity.](images/essay-03/figure-06.webp)
 
-*Figure 6 — Offense and defense.*
+_Figure 6 — Offense and defense._
 
 A simplified model illustrates the relationship:
 
@@ -552,7 +552,7 @@ A high-quality evidence-bearing pull request might contain:
 
 ![A pull request combines intent, implementation, verification, risk and rollback evidence.](images/essay-03/figure-07.webp)
 
-*Figure 7 — The evidence-bearing pull request.*
+_Figure 7 — The evidence-bearing pull request._
 
 The pull request becomes a standardized unit of change accompanied by an assurance package.
 
@@ -596,9 +596,9 @@ change:
     - Outcome impact not yet established
 
   provenance:
-    source_commit: "<commit-sha>"
-    verification_run: "<ci-run-id>"
-    policy_version: "v3"
+    source_commit: '<commit-sha>'
+    verification_run: '<ci-run-id>'
+    policy_version: 'v3'
 ```
 
 Eve’s WALL-E returns two artifacts to the person requesting a change. One is a merge request. The other is a running instance of the application in which the proposed behavior can be examined.
@@ -659,12 +659,12 @@ A more scalable approach is risk-adjusted autonomy.
 
 The amount of autonomy granted to an agent or production workflow should depend on the potential consequences of failure, the strength of available evidence, and the reversibility of the change.
 
-| Risk class | Example | Potential controls |
-|---|---|---|
-| Low | Isolated, reversible interface change | Automated verification and policy-based integration |
-| Medium | Customer-facing workflow modification | Expanded regression checks, staged rollout, targeted human review |
-| High | Authentication, financial logic, sensitive data migration | Mandatory specialist review and explicit authorization |
-| Critical | Irreversible or safety-critical operation | Independent assurance and tightly controlled execution |
+| Risk class | Example                                                   | Potential controls                                                |
+| ---------- | --------------------------------------------------------- | ----------------------------------------------------------------- |
+| Low        | Isolated, reversible interface change                     | Automated verification and policy-based integration               |
+| Medium     | Customer-facing workflow modification                     | Expanded regression checks, staged rollout, targeted human review |
+| High       | Authentication, financial logic, sensitive data migration | Mandatory specialist review and explicit authorization            |
+| Critical   | Irreversible or safety-critical operation                 | Independent assurance and tightly controlled execution            |
 
 The classifications are illustrative. Every organization must define its own policies according to its architecture, obligations, and tolerance for risk.
 
@@ -693,13 +693,13 @@ Additional assurance is economically justified when its expected reduction in fa
 
 Consider two hypothetical changes.
 
-| | Low-risk change | High-risk change |
-|---|---:|---:|
-| Impact of failure | $1,000 | $500,000 |
-| Initial failure probability | 2% | 2% |
-| Initial expected loss | $20 | $10,000 |
-| Failure probability after additional review | 0.5% | 0.5% |
-| Expected loss avoided | $15 | $7,500 |
+|                                             | Low-risk change | High-risk change |
+| ------------------------------------------- | --------------: | ---------------: |
+| Impact of failure                           |          $1,000 |         $500,000 |
+| Initial failure probability                 |              2% |               2% |
+| Initial expected loss                       |             $20 |          $10,000 |
+| Failure probability after additional review |            0.5% |             0.5% |
+| Expected loss avoided                       |             $15 |           $7,500 |
 
 A $500 additional review would be difficult to justify for the first change on these assumptions.
 
@@ -783,7 +783,7 @@ These measures correspond to different boundaries within the production system.
 
 ![Three clocks measure time from prioritization to code completion, delivery and outcome evidence.](images/essay-03/figure-08.webp)
 
-*Figure 8 — The three clocks of software production.*
+_Figure 8 — The three clocks of software production._
 
 Let:
 
@@ -835,11 +835,11 @@ Consider an intervention that previously required ten days to implement, five ad
 
 Now suppose AI reduces implementation time from ten days to one day, while the remaining stages remain unchanged.
 
-| Measure | Before AI | After AI |
-|---|---:|---:|
-| Feature Time to Code Complete | 10 days | 1 day |
-| Feature Time to Ship | 15 days | 6 days |
-| Feature Time to Validated Outcome | 35 days | 26 days |
+| Measure                           | Before AI | After AI |
+| --------------------------------- | --------: | -------: |
+| Feature Time to Code Complete     |   10 days |    1 day |
+| Feature Time to Ship              |   15 days |   6 days |
+| Feature Time to Validated Outcome |   35 days |  26 days |
 
 Implementation latency declines by 90%.
 
@@ -918,7 +918,7 @@ flowchart TD
     K --> B
 ```
 
-*Figure 9 — The AI-native code supply chain*
+_Figure 9 — The AI-native code supply chain_
 
 Many of the components necessary to construct such a system already exist.
 
@@ -1070,24 +1070,36 @@ It is to maximize the rate at which economically valuable outcomes can be safely
 
 ### Further reading
 
-- W. Edwards Deming, *Out of the Crisis* (1986).
-- John D. C. Little, *A Proof for the Queuing Formula: L = λW* (1961).
-- Eliyahu Goldratt and Jeff Cox, *The Goal* (1984).
-- Taiichi Ohno, *Toyota Production System: Beyond Large-Scale Production* (English edition, 1988).
-- Marc Levinson, *The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger* (2006).
-- Donald Reinertsen, *The Principles of Product Development Flow* (2009).
-- Jez Humble and David Farley, *Continuous Delivery* (2010).
-- Nicole Forsgren, Jez Humble, and Gene Kim, *Accelerate* (2018).
-- Ron Kohavi, Diane Tang, and Ya Xu, *Trustworthy Online Controlled Experiments* (2020).
+- W. Edwards Deming, _Out of the Crisis_ (1986).
+- John D. C. Little, _A Proof for the Queuing Formula: L = λW_ (1961).
+- Eliyahu Goldratt and Jeff Cox, _The Goal_ (1984).
+- Taiichi Ohno, _Toyota Production System: Beyond Large-Scale Production_ (English edition, 1988).
+- Marc Levinson, _The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger_ (2006).
+- Donald Reinertsen, _The Principles of Product Development Flow_ (2009).
+- Jez Humble and David Farley, _Continuous Delivery_ (2010).
+- Nicole Forsgren, Jez Humble, and Gene Kim, _Accelerate_ (2018).
+- Ron Kohavi, Diane Tang, and Ya Xu, _Trustworthy Online Controlled Experiments_ (2020).
 
 ---
 
-*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+### About the cover
+
+**Plate III — The Architecture of Production.** Industrial assembly line.
+
+A mechanical conveyor transports standardized components through successive stages of fabrication, finishing, and inspection.
+
+The apparatus illustrates how abundant implementation capacity must be integrated into a coordinated production system capable of delivering reliable software.
+
+**Red accent:** the inspection point where assurance enters the production process.
+
+---
+
+_This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value._
 
 ### Empirical evidence
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: [The Falling Marginal Cost of Software — When Code Stops Being Scarce](02-the-falling-marginal-cost-of-software.md).*
+_Previous: [The Falling Marginal Cost of Software — When Code Stops Being Scarce](02-the-falling-marginal-cost-of-software.md)._
 
-*Next: [The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era](04-the-economics-of-engineering-quality.md).*
+_Next: [The Economics of Engineering Quality — Balancing Production and Assurance in the AI Era](04-the-economics-of-engineering-quality.md)._

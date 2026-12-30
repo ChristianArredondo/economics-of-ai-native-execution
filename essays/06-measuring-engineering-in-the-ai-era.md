@@ -1,12 +1,12 @@
 # Measuring Engineering in the AI Era
 
-### From Engineering Activity to Economic Contribution
-
----
+*From Engineering Activity to Economic Contribution*
 
 ![A mechanical recorder traces a rising line on a rotating paper drum.](../brand/covers/plate-06.webp)
 
-*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VI)*
+**The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VI)**
+
+---
 
 Imagine two software engineers operating within the same organization.
 
@@ -1163,6 +1163,18 @@ It requires understanding the economic consequences of the opportunities they se
 - Nicole Forsgren et al., The SPACE of Developer Productivity: There’s More to It Than You Think (2021).
 - Daniel Russo et al., *The DevEx Framework: Developer Experience in Practice* (2023).
 - Judea Pearl and Dana Mackenzie, *The Book of Why* (2018).
+
+---
+
+### About the cover
+
+**Plate VI — The Measurement of Value.** Mechanical chart recorder.
+
+A precision sensing mechanism translates activity into a continuous, observable record on a rotating drum.
+
+The apparatus illustrates the importance of measuring the consequences of engineering work. Measurement makes it possible to distinguish production, delivery, learning, and economic contribution.
+
+**Red accent:** the moment observation becomes recorded evidence.
 
 ---
 

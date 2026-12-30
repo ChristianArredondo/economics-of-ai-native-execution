@@ -1,10 +1,12 @@
 # The AI-Native Enterprise
 
-### The Allocation of Intelligence, Execution, and Economic Value
+*The Allocation of Intelligence, Execution, and Economic Value*
 
 ![Three geared modules connect to a single measuring dial.](../brand/covers/plate-10.webp)
 
-*The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay X)*
+**The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay X)**
+
+---
 
 In 1937, the economist Ronald Coase published a paper that asked a deceptively simple question.
 
@@ -807,6 +809,18 @@ Artificial intelligence is another chapter in that history.
 - Tim Qi, Lukas Eipert, Maciek Pękala, and Dima Zaytsev, [*Code Review at Linear*](https://linear.app/data/code-review) (2026). Company-reported engineering and review data.
 - Joel Becker, Nate Rush, Beth Barnes, and David Rein, [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) (July 10, 2025). METR. Randomized task-level study.
 - Joel Becker, Nate Rush, Tom Cunningham, David Rein, and Khalid Mahamud, [*We Are Changing Our Developer Productivity Experiment Design*](https://metr.org/blog/2026-02-24-uplift-update/) (February 24, 2026). METR. Follow-up and methodological limitations.
+
+---
+
+### About the cover
+
+**Plate X — The Architecture of Allocation.** Integrated mechanical transmission and central measuring instrument.
+
+Multiple mechanical subsystems operate through a shared transmission connected to a central calibrated instrument.
+
+The apparatus represents an organization in which autonomous outcome owners operate through shared productive infrastructure, while leadership evaluates collective performance and reallocates scarce resources according to emerging evidence.
+
+**Red accent:** the central indicator that informs organizational judgment and resource allocation.
 
 ---
 

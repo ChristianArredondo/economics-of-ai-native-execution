@@ -1,10 +1,12 @@
 # From AI-Assisted to AI-Native
 
-### The Organizational Architecture of Abundant Execution
+*The Organizational Architecture of Abundant Execution*
 
 ![Belt-driven machines share an overhead shaft on the left, while individual motors power machines on the right.](../brand/covers/plate-09.webp)
 
-*The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay IX)*
+**The Economics of AI-Native Execution — Part III: The AI-Native Enterprise (Essay IX)**
+
+---
 
 Toward the end of the nineteenth century, industrial electricity introduced an opportunity to reconsider the design of the factory.
 
@@ -659,6 +661,18 @@ That is the subject of the final essay.
 - DORA, [*State of AI-assisted Software Development*](https://dora.dev/research/2025/dora-report/) (2025).
 - Joel Becker et al., [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://arxiv.org/abs/2507.09089) (2025).
 - METR, [*We Are Changing Our Developer Productivity Experiment Design*](https://metr.org/blog/2026-02-24-uplift-update/) (2026).
+
+---
+
+### About the cover
+
+**Plate IX — The Reorganization of Production.** Transition from centralized line shafts to distributed electric motors.
+
+A sequence of industrial machines transitions from a common mechanical power source to independently powered workstations.
+
+The illustration draws on the historical transformation of factories through electrification. The full productive potential of a general-purpose technology emerges as organizations redesign their workflows, infrastructure, and operating models around its capabilities.
+
+**Red accent:** the coupling of an independently powered machine, representing the transition toward AI-native execution.
 
 ---
 

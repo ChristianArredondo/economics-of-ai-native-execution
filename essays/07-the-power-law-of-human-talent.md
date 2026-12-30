@@ -1,12 +1,12 @@
 # The Power Law of Human Talent
 
-### Will AI Turn 10x Engineers Into 100x Engineers?
-
----
+*Will AI Turn 10x Engineers Into 100x Engineers?*
 
 ![Three levers move pointers by different amounts on separate scales.](../brand/covers/plate-07.webp)
 
-*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VII)*
+**The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VII)**
+
+---
 
 In 1981, economist Sherwin Rosen examined a peculiar characteristic of certain labor markets.
 
@@ -595,6 +595,18 @@ If the contribution of certain individuals becomes sufficiently large, observabl
 - Joel Becker et al., [*Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*](https://arxiv.org/abs/2507.09089) (2025).
 - Fabrizio Dell’Acqua et al., [*Navigating the Jagged Technological Frontier*](https://doi.org/10.1287/orsc.2025.21838) (2026). Organization Science.
 - METR, [*We Are Changing Our Developer Productivity Experiment Design*](https://metr.org/blog/2026-02-24-uplift-update/) (2026).
+
+---
+
+### About the cover
+
+**Plate VII — The Amplification of Contribution.** Mechanical leverage apparatus.
+
+A common mechanical input passes through several lever configurations, producing different degrees of displacement.
+
+The apparatus illustrates how access to the same execution technology can produce substantially different economic outcomes depending on individual judgment, expertise, opportunity, and leverage.
+
+**Red accent:** the greatest amplified displacement, representing disproportionate economic contribution.
 
 ---
 

@@ -1,12 +1,12 @@
 # The Rise of the Mini-Founder
 
-### The Convergence of Engineering, Product, and Business
-
----
+*The Convergence of Engineering, Product, and Business*
 
 ![Several geared shafts converge at a red coupling and drive one output shaft.](../brand/covers/plate-05.webp)
 
-*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay V)*
+**The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay V)**
+
+---
 
 The early-stage technology founder occupies an unusual position in the economy.
 
@@ -887,6 +887,18 @@ The next question is how the economic value of the individuals directing that pr
 - Oliver E. Williamson, *Markets and Hierarchies* (1975).
 - Eric Ries, *The Lean Startup* (2011).
 - Matthew Skelton and Manuel Pais, *Team Topologies* (2019).
+
+---
+
+### About the cover
+
+**Plate V — The Integration of Ownership.** Mechanical differential.
+
+Several independent mechanical inputs converge through a central differential into a unified output shaft.
+
+The apparatus represents the integration of traditionally separate functional responsibilities under unified economic outcome ownership. The mini-founder becomes the coordinating mechanism through which specialized capabilities produce a coherent result.
+
+**Red accent:** the central coupling where distributed capabilities become unified ownership.
 
 ---
 

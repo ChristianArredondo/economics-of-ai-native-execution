@@ -1,10 +1,10 @@
 # Why Engineers Will Negotiate Like Professional Athletes
 
-### Bargaining Power and the Economics of Employment in the AI Era
+*Bargaining Power and the Economics of Employment in the AI Era*
 
 ![A screw press stamps a laurel wreath onto a red wax seal.](../brand/covers/plate-08.webp)
 
-*The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VIII)*
+**The Economics of AI-Native Execution — Part II: The Economics of Human Contribution (Essay VIII)**
 
 ---
 
@@ -694,6 +694,18 @@ That is the subject of the third part of this series.
 - Bengt Holmström and Paul Milgrom, [*Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design*](https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf) (1991). Journal of Law, Economics, & Organization, 7, 24–52.
 - David Card, Ana Rute Cardoso, Joerg Heining, and Patrick Kline, [*Firms and Labor Market Inequality: Evidence and Some Theory*](https://doi.org/10.1086/694153) (2018). Journal of Labor Economics, 36(S1), S13–S70.
 - U.S. Department of Labor, [*Severance Pay*](https://www.dol.gov/general/topic/benefits-other/severancepay).
+
+---
+
+### About the cover
+
+**Plate VIII — The Capture of Value.** Mechanical seal press.
+
+A precision press applies a permanent seal to a formal document.
+
+The apparatus represents the contractual and institutional mechanisms through which individuals capture a share of the economic value they help create. Bargaining power, substitutability, credible alternatives, and negotiated protections shape that distribution.
+
+**Red accent:** the seal where negotiated economic rights become formalized.
 
 ---
 

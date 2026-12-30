@@ -1,12 +1,12 @@
 # The Falling Marginal Cost of Software
 
-### When Code Stops Being Scarce
-
----
+_When Code Stops Being Scarce_
 
 ![A rotary press produces sheets of varied patterns, with one sheet highlighted in red.](../brand/covers/plate-02.webp)
 
-*The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay II)*
+**The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay II)**
+
+---
 
 In 1865, the English economist William Stanley Jevons observed something counterintuitive about the relationship between technological efficiency and resource consumption.
 
@@ -97,14 +97,14 @@ But because the cost of producing the software exceeds what the organization is 
 
 Now suppose AI-enabled development reduces the initial implementation cost to $8,000, while annual operating and maintenance costs remain unchanged.
 
-| | Conventional development | AI-enabled development |
-|---|---:|---:|
-| Annual economic benefit | $20,000 | $20,000 |
-| Initial implementation cost | $80,000 | $8,000 |
-| Annual recurring cost | $10,000 | $10,000 |
-| Simple payback period | 8 years | 9.6 months |
+|                             | Conventional development | AI-enabled development |
+| --------------------------- | -----------------------: | ---------------------: |
+| Annual economic benefit     |                  $20,000 |                $20,000 |
+| Initial implementation cost |                  $80,000 |                 $8,000 |
+| Annual recurring cost       |                  $10,000 |                $10,000 |
+| Simple payback period       |                  8 years |             9.6 months |
 
-*Hypothetical example, excluding discounting and uncertainty.*
+_Hypothetical example, excluding discounting and uncertainty._
 
 The underlying business problem has not changed.
 
@@ -174,15 +174,15 @@ It may also reduce discovery, validation, maintenance, and coordination costs, a
 
 Consider an illustrative portfolio of software opportunities:
 
-| Initiative | Present value of benefits | Conventional lifecycle cost | AI-enabled lifecycle cost |
-|---|---:|---:|---:|
-| Enterprise CRM | $5M | $1.5M | $700K |
-| Specialized industry platform | $500K | $250K | $100K |
-| Financial reconciliation workflow | $80K | $120K | $35K |
-| Department-specific dashboard | $25K | $50K | $12K |
-| Individual productivity application | $5K | $15K | $2K |
+| Initiative                          | Present value of benefits | Conventional lifecycle cost | AI-enabled lifecycle cost |
+| ----------------------------------- | ------------------------: | --------------------------: | ------------------------: |
+| Enterprise CRM                      |                       $5M |                       $1.5M |                     $700K |
+| Specialized industry platform       |                     $500K |                       $250K |                     $100K |
+| Financial reconciliation workflow   |                      $80K |                       $120K |                      $35K |
+| Department-specific dashboard       |                      $25K |                        $50K |                      $12K |
+| Individual productivity application |                       $5K |                        $15K |                       $2K |
 
-*Illustrative present-value estimates, not empirical measurements.*
+_Illustrative present-value estimates, not empirical measurements._
 
 The first two initiatives were economically viable before AI.
 
@@ -192,7 +192,7 @@ I think of this expanding set of economically viable applications as the **softw
 
 ![Lower lifecycle costs expand the range of viable software investments.](images/essay-02/figure-01.webp)
 
-*Figure 1 — The expanding software production frontier.*
+_Figure 1 — The expanding software production frontier._
 
 Historically, the frontier favored applications capable of generating sufficient economic value to justify substantial development costs.
 
@@ -235,15 +235,15 @@ Total annual expenditure is $10 million.
 Now suppose the cost per initiative declines by 90%.
 
 | Demand expansion | Annual initiatives | Cost per initiative | Total expenditure |
-|---|---:|---:|---:|
-| No expansion | 100 | $10,000 | $1M |
-| 5x expansion | 500 | $10,000 | $5M |
-| 10x expansion | 1,000 | $10,000 | $10M |
-| 20x expansion | 2,000 | $10,000 | $20M |
+| ---------------- | -----------------: | ------------------: | ----------------: |
+| No expansion     |                100 |             $10,000 |               $1M |
+| 5x expansion     |                500 |             $10,000 |               $5M |
+| 10x expansion    |              1,000 |             $10,000 |              $10M |
+| 20x expansion    |              2,000 |             $10,000 |              $20M |
 
 ![A 90% cost reduction and tenfold demand expansion leave spending at $10 million.](images/essay-02/figure-02.webp)
 
-*Figure 2 — The economics of demand expansion.*
+_Figure 2 — The economics of demand expansion._
 
 A tenfold improvement in production efficiency does not necessarily imply a tenfold reduction in aggregate expenditure.
 
@@ -301,7 +301,7 @@ AI may extend this progression further.
 
 ![The minimum viable market shrinks from many industries to one workflow.](images/essay-02/figure-03.webp)
 
-*Figure 3 — The increasing granularity of software.*
+_Figure 3 — The increasing granularity of software._
 
 The economically viable market may move from an industry to an organization, from an organization to a department, and from a department to an individual workflow.
 
@@ -355,7 +355,7 @@ Factories could increasingly organize machinery around the requirements of produ
 
 Factory layouts, material flows, and production processes could be redesigned.
 
-The economic historian Paul David explored this relationship in his 1990 essay, *The Dynamo and the Computer*, examining the importance of complementary organizational changes in realizing the productivity benefits of general-purpose technologies.
+The economic historian Paul David explored this relationship in his 1990 essay, _The Dynamo and the Computer_, examining the importance of complementary organizational changes in realizing the productivity benefits of general-purpose technologies.
 
 The lesson is not that every technology follows an identical historical trajectory.
 
@@ -365,7 +365,7 @@ Removing a constraint creates an opportunity to redesign the architecture itself
 
 ![Distributed motors allow factory layouts to follow production flow.](images/essay-02/figure-04.webp)
 
-*Figure 4 — From centralized power to distributed production.*
+_Figure 4 — From centralized power to distributed production._
 
 Software engineering organizations may be confronting a comparable transition.
 
@@ -429,19 +429,19 @@ These costs respond differently to technological improvements.
 
 Consider the following hypothetical software initiative:
 
-| Cost component | Conventional | AI-enabled |
-|---|---:|---:|
-| Discovery and specification | $15K | $12K |
-| Implementation | $40K | $4K |
-| Integration | $10K | $5K |
-| Validation | $10K | $6K |
-| Operations and maintenance | $20K | $16K |
-| Coordination and risk | $5K | $5K |
-| **Total** | **$100K** | **$48K** |
+| Cost component              | Conventional | AI-enabled |
+| --------------------------- | -----------: | ---------: |
+| Discovery and specification |         $15K |       $12K |
+| Implementation              |         $40K |        $4K |
+| Integration                 |         $10K |        $5K |
+| Validation                  |         $10K |        $6K |
+| Operations and maintenance  |         $20K |       $16K |
+| Coordination and risk       |          $5K |        $5K |
+| **Total**                   |    **$100K** |   **$48K** |
 
 ![Implementation costs fall 90% while total costs fall from $100,000 to $48,000.](images/essay-02/figure-05.webp)
 
-*Figure 5 — The changing cost structure of software.*
+_Figure 5 — The changing cost structure of software._
 
 Implementation costs decline by 90%.
 
@@ -591,16 +591,16 @@ When execution capacity becomes abundant, the challenge increasingly becomes ide
 
 This suggests a shift in the relative sources of competitive advantage.
 
-| Capability | Potential change in relative importance |
-|---|---|
-| Routine implementation | Declines |
-| Specialized technical expertise | Remains significant |
-| Distribution and customer access | Increases |
-| Proprietary information | Increases |
-| Domain expertise | Increases |
-| Trust and assurance | Increases |
-| Judgment and capital allocation | Increases |
-| Ability to learn from the market | Increases |
+| Capability                       | Potential change in relative importance |
+| -------------------------------- | --------------------------------------- |
+| Routine implementation           | Declines                                |
+| Specialized technical expertise  | Remains significant                     |
+| Distribution and customer access | Increases                               |
+| Proprietary information          | Increases                               |
+| Domain expertise                 | Increases                               |
+| Trust and assurance              | Increases                               |
+| Judgment and capital allocation  | Increases                               |
+| Ability to learn from the market | Increases                               |
 
 These are directional hypotheses, not universal predictions.
 
@@ -667,11 +667,11 @@ Where:
 If the human effort required per initiative declines by 90%, the number of initiatives must increase tenfold for aggregate human labor demand to remain unchanged.
 
 | Expansion in software production | Human labor per initiative | Aggregate labor demand |
-|---|---:|---:|
-| 1x | 10% of baseline | 10% of baseline |
-| 5x | 10% of baseline | 50% of baseline |
-| 10x | 10% of baseline | 100% of baseline |
-| 20x | 10% of baseline | 200% of baseline |
+| -------------------------------- | -------------------------: | ---------------------: |
+| 1x                               |            10% of baseline |        10% of baseline |
+| 5x                               |            10% of baseline |        50% of baseline |
+| 10x                              |            10% of baseline |       100% of baseline |
+| 20x                              |            10% of baseline |       200% of baseline |
 
 This model deliberately abstracts away from wages, skill composition, organizational changes, and the emergence of new categories of work.
 
@@ -809,25 +809,37 @@ But it will increasingly need people and organizations capable of determining wh
 
 ### Further reading
 
-- William Stanley Jevons, *The Coal Question* (1865).
-- Ronald Coase, *The Nature of the Firm* (1937).
-- Gene Amdahl, *Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities* (1967).
-- Eliyahu Goldratt and Jeff Cox, *The Goal* (1984).
-- David Teece, *Profiting from Technological Innovation* (1986).
-- Frederick Brooks, *No Silver Bullet: Essence and Accidents of Software Engineering* (1987).
-- Paul David, *The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox* (1990).
-- W. Brian Arthur, *Increasing Returns and the New World of Business* (1996).
-- Carl Shapiro and Hal Varian, *Information Rules* (1998).
-- Taiichi Ohno, *Toyota Production System: Beyond Large-Scale Production* (English edition, 1988).
+- William Stanley Jevons, _The Coal Question_ (1865).
+- Ronald Coase, _The Nature of the Firm_ (1937).
+- Gene Amdahl, _Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities_ (1967).
+- Eliyahu Goldratt and Jeff Cox, _The Goal_ (1984).
+- David Teece, _Profiting from Technological Innovation_ (1986).
+- Frederick Brooks, _No Silver Bullet: Essence and Accidents of Software Engineering_ (1987).
+- Paul David, _The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox_ (1990).
+- W. Brian Arthur, _Increasing Returns and the New World of Business_ (1996).
+- Carl Shapiro and Hal Varian, _Information Rules_ (1998).
+- Taiichi Ohno, _Toyota Production System: Beyond Large-Scale Production_ (English edition, 1988).
 
 ---
 
-*This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value.*
+### About the cover
+
+**Plate II — The Expansion of Production.** Industrial rotary printing press.
+
+A narrow stream of blank paper enters a printing press and emerges as an expanding collection of increasingly diverse printed sheets.
+
+As the marginal cost of software production falls, a greater number and variety of applications become economically viable.
+
+**Red accent:** a newly viable economic opportunity.
+
+---
+
+_This essay is part of The Economics of AI-Native Execution, an ongoing inquiry into the relationship between intelligence, production, and economic value._
 
 ### Empirical evidence
 
 Appendix A — Evidence from Industry collects the case studies, counterevidence, and open questions behind the ten essays in The Economics of AI-Native Execution.
 
-*Previous: [Outcome-Driven Development: What Facebook Knew Before AI](01-outcome-driven-development.md).*
+_Previous: [Outcome-Driven Development: What Facebook Knew Before AI](01-outcome-driven-development.md)._
 
-*Next: [The Code Supply Chain — Engineering in an Age of Abundant Code](03-the-code-supply-chain.md).*
+_Next: [The Code Supply Chain — Engineering in an Age of Abundant Code](03-the-code-supply-chain.md)._

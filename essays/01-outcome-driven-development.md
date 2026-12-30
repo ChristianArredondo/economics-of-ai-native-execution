@@ -1,16 +1,12 @@
 # Outcome-Driven Development: What Facebook Knew Before AI
 
-*Why the development philosophy of the world’s most productive engineering organizations is becoming a necessity for everyone.*
+_Why the development philosophy of the world’s most productive engineering organizations is becoming a necessity for everyone._
 
 ![A convex lens focuses parallel rays on a single red point.](../brand/covers/plate-01.webp)
 
 **The Economics of AI-Native Execution — Part I: The Economics of Software Production (Essay I)**
 
-Christian Arredondo · December 8, 2026
-
 ---
-
-## What Facebook knew before AI
 
 For much of the history of software engineering, the fundamental constraint was our ability to build software.
 
@@ -115,13 +111,13 @@ The ability to acquire and interpret the resulting evidence becomes correspondin
 
 This is the important parallel between Facebook and the AI-native engineering organization.
 
-| | Traditional software organization | Facebook-era Big Tech | AI-native organization |
-|---|---|---|---|
-| Execution capacity | Relatively scarce | Abundant within leading firms | Increasingly accessible |
-| Primary constraint | Implementation | Discovery and experimentation | Judgment and validation |
-| Unit of work | Feature | Experiment | Outcome |
-| Development focus | Delivery | Empirical optimization | Value creation |
-| Success criteria | Software shipped | Hypothesis validated | Outcome achieved |
+|                    | Traditional software organization | Facebook-era Big Tech         | AI-native organization  |
+| ------------------ | --------------------------------- | ----------------------------- | ----------------------- |
+| Execution capacity | Relatively scarce                 | Abundant within leading firms | Increasingly accessible |
+| Primary constraint | Implementation                    | Discovery and experimentation | Judgment and validation |
+| Unit of work       | Feature                           | Experiment                    | Outcome                 |
+| Development focus  | Delivery                          | Empirical optimization        | Value creation          |
+| Success criteria   | Software shipped                  | Hypothesis validated          | Outcome achieved        |
 
 Facebook’s operating environment was exceptional.
 
@@ -153,12 +149,12 @@ For simplicity, assume each capacity is expressed in comparable initiatives per 
 
 Consider a hypothetical engineering team:
 
-| Capacity | Before AI | After AI |
-|---|---:|---:|
-| Hypotheses identified per month | 30 | 30 |
-| Hypotheses implementable per month | 10 | 50 |
-| Hypotheses reliably evaluable per month | 20 | 20 |
-| Validated initiative throughput ceiling | 10 | 20 |
+| Capacity                                | Before AI | After AI |
+| --------------------------------------- | --------: | -------: |
+| Hypotheses identified per month         |        30 |       30 |
+| Hypotheses implementable per month      |        10 |       50 |
+| Hypotheses reliably evaluable per month |        20 |       20 |
+| Validated initiative throughput ceiling |        10 |       20 |
 
 Implementation capacity has increased fivefold, but the upper bound on validated innovation throughput has only doubled.
 
@@ -168,7 +164,7 @@ The organization has solved one bottleneck only to expose another.
 
 ![Execution rises from 10 to 50 initiatives per month. Validation capacity stays at 20, so the throughput ceiling doubles from 10 to 20.](images/essay-01/figure-01.webp)
 
-*Figure 1 — The shifting bottleneck: a conceptual comparison of discovery, execution, and validation capacity before and after AI adoption.*
+_Figure 1 — The shifting bottleneck: a conceptual comparison of discovery, execution, and validation capacity before and after AI adoption._
 
 This is an application of a familiar principle from the Theory of Constraints: improving a non-bottleneck does not necessarily improve the throughput of the overall system.
 
@@ -267,16 +263,16 @@ It might involve removing unnecessary configuration steps, improving the quality
 
 The outcome remains constant while the implementation is allowed to change.
 
-| Dimension | Conventional development | Outcome-Driven Development |
-|---|---|---|
-| Starting point | Proposed solution | Desired outcome |
-| Unit of work | Feature or ticket | Outcome |
-| Requirements | Functional specification | Outcome specification |
-| Implementation | Predetermined deliverable | Testable hypothesis |
-| Acceptance criteria | Functional correctness | Evidence of impact |
-| Roadmap | Portfolio of features | Portfolio of outcomes |
-| Accountability | Delivery | Value creation |
-| Completion | Production deployment | Outcome evaluation |
+| Dimension           | Conventional development  | Outcome-Driven Development |
+| ------------------- | ------------------------- | -------------------------- |
+| Starting point      | Proposed solution         | Desired outcome            |
+| Unit of work        | Feature or ticket         | Outcome                    |
+| Requirements        | Functional specification  | Outcome specification      |
+| Implementation      | Predetermined deliverable | Testable hypothesis        |
+| Acceptance criteria | Functional correctness    | Evidence of impact         |
+| Roadmap             | Portfolio of features     | Portfolio of outcomes      |
+| Accountability      | Delivery                  | Value creation             |
+| Completion          | Production deployment     | Outcome evaluation         |
 
 ODD does not eliminate the need for features, tickets, or technical specifications.
 
@@ -324,12 +320,12 @@ Outcome-Driven Development is not intended to replace existing technical methodo
 
 It operates at a different level of abstraction.
 
-| Methodology | Fundamental question |
-|---|---|
-| Test-Driven Development | Does the implementation satisfy its expected behavior? |
-| Domain-Driven Design | Does the software accurately model the problem domain? |
-| Behavior-Driven Development | Does the system behave as stakeholders expect? |
-| Outcome-Driven Development | Does the system produce the intended real-world impact? |
+| Methodology                 | Fundamental question                                    |
+| --------------------------- | ------------------------------------------------------- |
+| Test-Driven Development     | Does the implementation satisfy its expected behavior?  |
+| Domain-Driven Design        | Does the software accurately model the problem domain?  |
+| Behavior-Driven Development | Does the system behave as stakeholders expect?          |
+| Outcome-Driven Development  | Does the system produce the intended real-world impact? |
 
 An outcome-driven organization can, and often should, employ all of these methodologies.
 
@@ -343,7 +339,7 @@ ODD treats technical excellence as both an enabler of sustainable value creation
 
 ![The desired outcome guides hypotheses and interventions. DDD, BDD and TDD govern implementation within security, reliability and maintainability constraints.](images/essay-01/figure-02.webp)
 
-*Figure 2 — The hierarchy of development objectives: business outcomes guide hypotheses and product interventions, while domain modeling, behavioral specifications, testing, security, and reliability govern their implementation.*
+_Figure 2 — The hierarchy of development objectives: business outcomes guide hypotheses and product interventions, while domain modeling, behavioral specifications, testing, security, and reliability govern their implementation._
 
 As AI agents become increasingly capable of executing technical methodologies, humans may spend less time directly implementing them.
 
@@ -442,7 +438,7 @@ This creates traceability between the code being introduced into a system and th
 
 ![Two hypotheses generate three work orders. Deployment evidence feeds back into the original outcome specification.](images/essay-01/figure-03.webp)
 
-*Figure 3 — The hierarchy of ODD artifacts. Business intent flows downward into execution, while empirical evidence flows back into organizational decision-making.*
+_Figure 3 — The hierarchy of ODD artifacts. Business intent flows downward into execution, while empirical evidence flows back into organizational decision-making._
 
 The work order is particularly important in an AI-native engineering organization.
 
@@ -499,7 +495,7 @@ Define Outcome
 
 ![The team defines an outcome, tests an intervention and evaluates its impact before scaling, revising the hypothesis or stopping.](images/essay-01/figure-04.webp)
 
-*Figure 4 — The ODD lifecycle: a closed-loop engineering system in which observed outcomes inform subsequent hypotheses and implementation decisions.*
+_Figure 4 — The ODD lifecycle: a closed-loop engineering system in which observed outcomes inform subsequent hypotheses and implementation decisions._
 
 The important change is the introduction of a feedback loop that connects the engineering process to the state of the business.
 
@@ -521,7 +517,7 @@ FTTVO measures learning and validation latency.
 
 ![Three intervals begin at prioritization and end at code completion, delivery and outcome evaluation respectively.](images/essay-01/figure-05.webp)
 
-*Figure 5 — The three clocks of software engineering. AI can dramatically compress implementation latency without proportionally compressing delivery or validation latency. Outcome-driven organizations must distinguish between these three clocks.*
+_Figure 5 — The three clocks of software engineering. AI can dramatically compress implementation latency without proportionally compressing delivery or validation latency. Outcome-driven organizations must distinguish between these three clocks._
 
 Historically, these measures were more closely coupled in organizations where implementation represented a substantial portion of the overall development lifecycle.
 
@@ -577,15 +573,15 @@ Outcome-Driven Development must therefore be broader than experimentation in the
 
 Different outcomes require different forms of evidence.
 
-| Context | Potential validation approach |
-|---|---|
-| Consumer application | Randomized controlled experiments |
-| Enterprise SaaS | Paid pilots, design partnerships, staged rollouts |
-| Early-stage startup | Customer discovery and willingness-to-pay tests |
-| Internal business software | Operational efficiency measurements |
-| Infrastructure | Cost, latency, availability, and capacity benchmarks |
-| Security engineering | Threat modeling, control validation, and risk assessment |
-| Long-term innovation | Leading indicators and staged investment decisions |
+| Context                    | Potential validation approach                            |
+| -------------------------- | -------------------------------------------------------- |
+| Consumer application       | Randomized controlled experiments                        |
+| Enterprise SaaS            | Paid pilots, design partnerships, staged rollouts        |
+| Early-stage startup        | Customer discovery and willingness-to-pay tests          |
+| Internal business software | Operational efficiency measurements                      |
+| Infrastructure             | Cost, latency, availability, and capacity benchmarks     |
+| Security engineering       | Threat modeling, control validation, and risk assessment |
+| Long-term innovation       | Leading indicators and staged investment decisions       |
 
 These methods do not all provide the same strength of causal evidence. An observed improvement after a deployment, for example, is not necessarily proof that the deployment caused it.
 
@@ -704,7 +700,7 @@ Every meaningful increase in offensive capacity must be accompanied by sufficien
 
 ![A widening gap opens between the assurance capacity required by rising production and the capacity available without redesign.](images/essay-01/figure-06.webp)
 
-*Figure 6 — The offense-defense imbalance. When software production capacity grows faster than assurance capacity, organizations accumulate risk. AI-native engineering requires complementary investments in offense and defense.*
+_Figure 6 — The offense-defense imbalance. When software production capacity grows faster than assurance capacity, organizations accumulate risk. AI-native engineering requires complementary investments in offense and defense._
 
 Otherwise, the organization does not necessarily become more productive. It becomes more capable of introducing unverified changes into increasingly complex systems.
 
@@ -784,7 +780,7 @@ Yet organizations frequently adopt these practices without applying the same emp
 
 ![Parallel feedback loops apply outcome-driven development to customer problems and organizational practices.](images/essay-01/figure-07.webp)
 
-*Figure 7 — Outcome-Driven Development is recursive. The engineering organization should apply the same empirical discipline to improving its own operating model that it applies to improving its products.*
+_Figure 7 — Outcome-Driven Development is recursive. The engineering organization should apply the same empirical discipline to improving its own operating model that it applies to improving its products._
 
 An outcome-driven organization should establish a baseline, identify its primary constraints, formulate hypotheses about how to improve them, introduce controlled interventions where practical, and evaluate the results.
 
@@ -871,19 +867,31 @@ It may be the ability to determine what is worth building, and to prove that it 
 ### Further reading
 
 - Eytan Bakshy, Dean Eckles, and Michael S. Bernstein. [Designing and Deploying Online Field Experiments](https://arxiv.org/abs/1409.3174). 2014.
-- Ron Kohavi, Roger Longbotham, Dan Sommerfield, and Randal M. Henne. *Controlled Experiments on the Web: Survey and Practical Guide*. 2009.
-- Eliyahu M. Goldratt. *The Goal*. 1984.
-- Frederick P. Brooks Jr. *The Mythical Man-Month*. 1975.
-- Eric Evans. *Domain-Driven Design*. 2003.
-- Kent Beck. *Test-Driven Development: By Example*. 2002.
-- Eric Ries. *The Lean Startup*. 2011.
-- Tony Ulwick. *What Customers Want*. 2005.
-- Ronald Coase. *The Nature of the Firm*. 1937.
+- Ron Kohavi, Roger Longbotham, Dan Sommerfield, and Randal M. Henne. _Controlled Experiments on the Web: Survey and Practical Guide_. 2009.
+- Eliyahu M. Goldratt. _The Goal_. 1984.
+- Frederick P. Brooks Jr. _The Mythical Man-Month_. 1975.
+- Eric Evans. _Domain-Driven Design_. 2003.
+- Kent Beck. _Test-Driven Development: By Example_. 2002.
+- Eric Ries. _The Lean Startup_. 2011.
+- Tony Ulwick. _What Customers Want_. 2005.
+- Ronald Coase. _The Nature of the Firm_. 1937.
 
 ---
 
-*This essay is the first installment of The Economics of AI-Native Execution, a series exploring how artificial intelligence changes the economics of software engineering, organizational design, and human talent.*
+### About the cover
 
-*Revision 1.1 — Expanded the practical foundations of Outcome-Driven Development to include impact-sized roadmapping, engineering artifact hierarchies, delivery and validation latency, the offense-defense principle, and the recursive application of ODD to engineering organizations themselves.*
+**Plate I — The Concentration of Value.** Optical focusing apparatus.
 
-*Next: [The Falling Marginal Cost of Software — what happens when code stops being scarce?](02-the-falling-marginal-cost-of-software.md)*
+A convex lens concentrates numerous parallel rays into a single focal point.
+
+The rays represent abundant execution capacity. The lens represents human judgment, directing that capacity toward a meaningful economic outcome.
+
+**Red accent:** the focal point where execution translates into value.
+
+---
+
+_This essay is the first installment of The Economics of AI-Native Execution, a series exploring how artificial intelligence changes the economics of software engineering, organizational design, and human talent._
+
+_Revision 1.1 — Expanded the practical foundations of Outcome-Driven Development to include impact-sized roadmapping, engineering artifact hierarchies, delivery and validation latency, the offense-defense principle, and the recursive application of ODD to engineering organizations themselves._
+
+_Next: [The Falling Marginal Cost of Software — what happens when code stops being scarce?](02-the-falling-marginal-cost-of-software.md)_
