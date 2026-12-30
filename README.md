@@ -1,14 +1,14 @@
 # The Economics of AI-Native Execution
 
-**When AI makes implementation cheaper, what becomes worth doing?**
+**As AI makes it easier to build, how do we get better at creating value?**
 
-Ten essays and a research appendix by [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/) on how AI changes what software
-teams build, how they verify it, and who captures the value. Cheaper code can make
-previously marginal work worth doing. Verification, coordination, scarce judgment, and the
-time it takes to observe an outcome can still limit the return.
+By [Christian Arredondo](https://www.linkedin.com/in/christianarredondo1/)
 
-> Previously published as *The Economics of Execution*. The essays, their titles and their original
-> publication dates are unchanged; only the series name was updated in this edition.
+A collection of ten essays exploring how artificial intelligence changes the economics of software production, the organization of work, and the distribution of economic value.
+
+The essays develop a practical framework for engineers, leaders, and organizations to rethink the way they work, decide what to build, allocate resources, and measure whether their efforts create value.
+
+This is an ongoing research project and an open invitation to dialogue. The framework will evolve as new evidence emerges. Critiques, counterexamples, empirical findings, and alternative interpretations are welcome.
 
 ## Essays
 

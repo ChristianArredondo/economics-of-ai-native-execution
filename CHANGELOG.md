@@ -5,6 +5,8 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Rewrote the README introduction around the question "As AI makes it easier to build, how do we
+  get better at creating value?" and removed the note about the previous series name.
 - Essay IV §5: the reusable-assurance example now uses a $15,000 setup cost (break-even at about
   84 changes) to match Figure 4; it previously used $20,000 (about 112 changes). Table updated.
 - Added `GLOSSARY.md`: 22 terms quoted verbatim from the essays, each linked to its source
