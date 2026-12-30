@@ -1,4 +1,4 @@
-name: Edition check
+name: Checks
 
 on:
   push:
@@ -17,3 +17,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/check_edition.py
+      - run: python tools/check_glossary.py

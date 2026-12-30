@@ -30,7 +30,8 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 - **Series title** is set in `edition.json`. Never replace the ordinary word "execution" globally.
 - **Changelog:** log only changes readers care about (essay content, numbers, titles, terminology,
   new reader-facing material). Repo housekeeping belongs in commit messages only.
-- **Glossary:** quotations must stay verbatim and inside the section each entry links to.
+- **Glossary:** quotations must stay verbatim and inside the section each entry links to. Run
+  `python3 tools/check_glossary.py` after editing the glossary or an essay it quotes.
 - **Published copies:** the essays are also published on Substack. Prose changes here should be
   mirrored there by the author; note any mismatch readers could see in
   [KNOWN-ISSUES.md](KNOWN-ISSUES.md).

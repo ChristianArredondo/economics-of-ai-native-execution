@@ -77,14 +77,16 @@ LICENSE            CC BY 4.0: essays, guides, data and cover plates
 LICENSE-CODE       MIT: scripts and workflows
 ```
 
-Check the current edition (Python 3.10+, no dependencies):
+Run the checks (Python 3.10+, no dependencies). GitHub also runs both on every push and pull request.
 
 ```
 python3 tools/check_edition.py
+python3 tools/check_glossary.py
 ```
 
-This confirms every imported file matches the baseline apart from the series title and any
-revisions and removals declared in `edition.json`. `tools/check_import.py` verifies the original baseline
+The first confirms every imported file matches the baseline apart from the series title and any
+revisions and removals declared in `edition.json`. The second confirms every glossary quotation
+still appears word for word in the essay section it links to. `tools/check_import.py` verifies the original baseline
 only, so it passes on the baseline commit and fails once the edition diverges, by design.
 
 ## Citation
