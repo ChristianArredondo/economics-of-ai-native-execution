@@ -401,21 +401,21 @@ Where:
 
 Beyond this volume, each additional verification generates a positive marginal economic return relative to manual verification, subject to the assumptions of the model.
 
-Suppose the initial investment in an automated verification capability is $20,000.
+Suppose the initial investment in an automated verification capability is $15,000.
 
 Manual verification costs $200 per change.
 
 Automated verification costs $20 per change.
 
-The break-even point is approximately 112 changes.
+The break-even point is approximately 84 changes.
 
 | Changes verified | Manual verification | Automated verification |
 | - | -: | -: |
-| 50 | $10,000 | $21,000 |
-| 100 | $20,000 | $22,000 |
-| 250 | $50,000 | $25,000 |
-| 1,000 | $200,000 | $40,000 |
-| 5,000 | $1,000,000 | $120,000 |
+| 50 | $10,000 | $16,000 |
+| 100 | $20,000 | $17,000 |
+| 250 | $50,000 | $20,000 |
+| 1,000 | $200,000 | $35,000 |
+| 5,000 | $1,000,000 | $115,000 |
 
 ![Automated verification breaks even after 84 changes.](images/essay-04/figure-04.webp)
 
