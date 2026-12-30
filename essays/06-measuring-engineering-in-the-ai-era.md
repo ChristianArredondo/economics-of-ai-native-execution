@@ -206,7 +206,7 @@ But they should not be treated as interchangeable.
 
 ## 4. The three clocks of engineering
 
-In Essay III, I introduced three complementary measures of engineering flow:
+In Essay I, I introduced three complementary measures of engineering flow:
 
 - Feature Time to Code Complete (FTTCC).
 - Feature Time to Ship (FTTS).

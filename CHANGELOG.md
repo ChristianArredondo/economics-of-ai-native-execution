@@ -5,6 +5,7 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Essay VI §4 now credits Essay I (not Essay III) with introducing the three clocks.
 - Replaced outdated essay titles with the current ones: "The Engineer as a Mini-Founder" is now
   "The Rise of the Mini-Founder" (Essays IV and VI navigation, Essay X table, Appendix A table),
   and "The Power Law of Human Talent in the AI Era" is now "The Power Law of Human Talent"
