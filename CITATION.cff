@@ -3,8 +3,9 @@ message: "If you use or reference this work, please cite it as below."
 type: software
 title: "The Economics of AI-Native Execution"
 abstract: >-
-  Ten essays and a research appendix on how AI changes what software teams
-  build, how they verify it, and who captures the value.
+  A collection of ten essays exploring how artificial intelligence changes the
+  economics of software production, the organization of work, and the
+  distribution of economic value.
 authors:
   - family-names: Arredondo
     given-names: Christian
