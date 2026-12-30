@@ -47,6 +47,7 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 
 ## Also here
 
+- [Glossary](GLOSSARY.md): key terms such as Outcome-Driven Development, the three clocks (FTTCC, FTTS, FTTVO) and the assurance gap, quoted from their source essays.
 - [Outcome Review field guide](field-guides/outcome-review.md): a before-and-after review for one engineering decision.
 - [Cover plates and brand kit](brand/README.md).
 - [`catalog.json`](catalog.json): titles, paths, figures, and covers for every work.
@@ -56,6 +57,7 @@ Originally published on [Substack](https://christianarredondo.substack.com); eac
 ```
 essays/            one Markdown file per work; figures in essays/images/essay-NN/
 field-guides/      practical guides drawn from the essays
+GLOSSARY.md        key terms, quoted from and linked to their source sections
 brand/             cover plates (covers/) and the original brand kit (kit/)
 catalog.json       machine-readable index of the works
 edition.json       series title for this edition and the baseline it derives from

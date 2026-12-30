@@ -5,6 +5,8 @@ Original Substack publication dates are not changed by edits here.
 
 ## Unreleased
 
+- Added `GLOSSARY.md`: 22 terms quoted verbatim from the essays, each linked to its source
+  section, including the three clocks and how ODD differs from test-driven development.
 - Renamed the abbreviation FTVO to FTTVO (Feature Time to Validated Outcome) in Essays I, III
   and VI, for consistency with FTTCC and FTTS. Figures 1.5, 3.8, 6.2 and 6.6 still show FTVO
   in the artwork until they are regenerated.
