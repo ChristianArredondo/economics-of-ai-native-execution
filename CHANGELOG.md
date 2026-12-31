@@ -6,7 +6,8 @@ dates are unchanged.
 ## Unreleased
 
 - **New [open questions](OPEN_QUESTIONS.md)** list: the debates the framework is meant to inform,
-  starting with whether Scrum is dead and how the engineering manager role changes.
+  starting with whether Scrum is dead, how the engineering manager role changes, and how the
+  Twelve-Factor App changes.
 
 ## 1.1 — 2026-12-30
 
